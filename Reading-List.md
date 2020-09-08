@@ -1,4 +1,4 @@
-Go back [home](Home)
+Go back to the [wiki homepage](Home)
 
 **Free online books**
 
