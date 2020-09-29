@@ -1,4 +1,4 @@
-Go back to the [wiki homepage](Home)
+Go back to the [wiki homepage](Home).
  
 Office hours are a time when you can ask me questions about whatever you'd like. They aren't timetabled formally like [tutorials](Tutorial-Schedule). I have four 20 minute slots available every Friday during [term time](https://www.arts.ac.uk/students/term-dates) from 0900-1100:
 
