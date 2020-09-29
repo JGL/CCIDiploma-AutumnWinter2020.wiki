@@ -1,4 +1,4 @@
-Welcome to the CCIDiploma-AutumnWinter2020 wiki!
+Welcome to the Creative Computing Institute Diploma in Creative Computing 2020/2021 Unit 1 wiki!
 
 [Here is the Reading List](Reading-List).
 
