@@ -12,14 +12,15 @@ _Note: links below are to Amazon.co.uk pages via my [Amazon Associates account](
 
 
 Essential Reading:
-* [Gross, B., Bohnacker, H., Laub, J. and Lazzeroni, C. (2018) Generative Design: Visualize, Program, and Create with JavaScript in p5.js. Chronicle Books](https://www.amazon.co.uk/gp/product/1616897589/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=joelgethinlew-21&creative=6738&linkCode=as2&creativeASIN=1616897589&linkId=6dcf62d22da84babfc8b25a83ffeb83e).
+
+* [Shiffman, D. (2012) The Nature of Code. D. Shiffman](https://www.amazon.co.uk/gp/product/0985930802/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=joelgethinlew-21&creative=6738&linkCode=as2&creativeASIN=0985930802&linkId=b9dfaa76c6f8036a81f1ee3c586cfc6c) - this book is available as a free pdf, see link at start of page.
 * Lieberman, Z. (2012) Getting Started with openFrameworks. O’Reilly Media, Incorporated - currently out of print. Slack me to discuss.
 * [McCarthy, L., Reas, C. and Fry, B. (2015) Getting Started with p5.js: Making Interactive Graphics in JavaScript and Processing. Maker Media, Inc](https://www.amazon.co.uk/gp/product/1457186772/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=joelgethinlew-21&creative=6738&linkCode=as2&creativeASIN=1457186772&linkId=f687feb8e561d32f238f7c05e9870f06).
 
 Further Reading:
-* [Lechner, P. (2014) Multimedia Programming Using Max/MSP and TouchDesigner. Packt Publishing Ltd. Perevalov, D](https://www.amazon.co.uk/gp/product/1849699712/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=joelgethinlew-21&creative=6738&linkCode=as2&creativeASIN=1849699712&linkId=ab10b3edf1eaf9957028e58f81d55de7). 
+
+* [Gross, B., Bohnacker, H., Laub, J. and Lazzeroni, C. (2018) Generative Design: Visualize, Program, and Create with JavaScript in p5.js. Chronicle Books](https://www.amazon.co.uk/gp/product/1616897589/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=joelgethinlew-21&creative=6738&linkCode=as2&creativeASIN=1616897589&linkId=6dcf62d22da84babfc8b25a83ffeb83e).
 * [Tatarnikov, I. (Sodazot) (2015) openFrameworks Essentials. Packt Publishing Ltd](https://www.amazon.co.uk/gp/product/1784396141/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=joelgethinlew-21&creative=6738&linkCode=as2&creativeASIN=1784396141&linkId=871eecb9131e8ec4095ead3074aa8285).
-* [Shiffman, D. (2012) The Nature of Code. D. Shiffman](https://www.amazon.co.uk/gp/product/0985930802/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=joelgethinlew-21&creative=6738&linkCode=as2&creativeASIN=0985930802&linkId=b9dfaa76c6f8036a81f1ee3c586cfc6c) - this book is available as a free pdf, see link at start of page.
 
 ***
 
