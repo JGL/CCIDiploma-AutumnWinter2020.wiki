@@ -9,4 +9,3 @@
 * Favourite book (at the moment): [How to Read Water by Tristan Gooley](https://www.naturalnavigator.com/how-to-read-water/)
 * Favourite artist: [Agnes Martin](https://en.wikipedia.org/wiki/Agnes_Martin) or [Annie Albers](https://en.wikipedia.org/wiki/Anni_Albers)  
 * Favourite thing to do at the moment: Run! I've been doing my [Couch to 5k](https://www.bbc.co.uk/programmes/articles/2BN5HYHCwVPS1Krvzsk5wB2/the-couch-to-5k-challenge-makeyourmove) for the second time on lockdown, after I got injured
-* My Instagram: [@jgl](https://www.instagram.com/jgl/)
