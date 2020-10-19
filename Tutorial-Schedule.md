@@ -13,11 +13,12 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 5. 1200-1220: Farjana Choudhury
 6. 1230-1250: Danielle Daley
 7. 1400-1420: Molly Ellison
-8. 1430-1450: Imogen Fox
+8. 1430-1450: TBC
 9. 1500-1520: Tom Hagan
 10. 1530-1550: Livia Harper
 11. 1600-1620: Alliyah Jackson
 12. 1630-1650: Ben Jones
+13. 1700-1720: Imogen Fox
 
 ## Week 2 - Tuesday 27th October 2020 (week 44 of 53)
 
