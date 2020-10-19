@@ -22,7 +22,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 
 ## Week 2 - Tuesday 27th October 2020 (week 44 of 53)
 
-1. 1000-1020: Contance Leterre
+1. 1000-1020: Constance Leterre
 2. 1030-1050: Guilia Leoni Monteiro
 3. 1100-1120: Karl Murphy
 4. 1130-1150: Madison Neate
