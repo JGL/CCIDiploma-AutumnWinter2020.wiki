@@ -6,33 +6,33 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 
 ## Week 1 - Tuesday 20th October 2020 (week 43 of 53)
 
-1. 1000-1020: TBC
-2. 1030-1050: TBC
-3. 1100-1120: TBC
-4. 1130-1150: TBC
-5. 1200-1220: TBC
-6. 1230-1250: TBC
-7. 1400-1420: TBC
-8. 1430-1450: TBC
-9. 1500-1520: TBC
-10. 1530-1550: TBC
-11. 1600-1620: TBC
-12. 1630-1650: TBC
+1. 1000-1020: Flo Ballamy
+2. 1030-1050: Molly Bee
+3. 1100-1120: Clara Booth
+4. 1130-1150: Franki Callard
+5. 1200-1220: Farjana Choudhury
+6. 1230-1250: Danielle Daley
+7. 1400-1420: Molly Ellison
+8. 1430-1450: Imogen Fox
+9. 1500-1520: Tom Hagan
+10. 1530-1550: Livia Harper
+11. 1600-1620: Alliyah Jackson
+12. 1630-1650: Ben Jones
 
 ## Week 2 - Tuesday 27th October 2020 (week 44 of 53)
 
-1. 1000-1020: TBC
-2. 1030-1050: TBC
-3. 1100-1120: TBC
-4. 1130-1150: TBC
-5. 1200-1220: TBC
-6. 1230-1250: TBC
-7. 1400-1420: TBC
-8. 1430-1450: TBC
-9. 1500-1520: TBC
-10. 1530-1550: TBC
-11. 1600-1620: TBC
-12. 1630-1650: TBC
+1. 1000-1020: Contance Leterre
+2. 1030-1050: Guilia Leoni Monteiro
+3. 1100-1120: Karl Murphy
+4. 1130-1150: Madison Neate
+5. 1200-1220: Misha Notley
+6. 1230-1250: Ella Richardson
+7. 1400-1420: Colin Thelermont
+8. 1430-1450: Will Vine
+9. 1500-1520: Dan Welch
+10. 1530-1550: Yasmin Ali Ahmed
+11. 1600-1620: Jorge Alosno Baldo
+12. 1630-1650: Niall Ashley
 
 ## Week 3 - Tuesday 3rd November 2020 (week 45 of 53)
 
