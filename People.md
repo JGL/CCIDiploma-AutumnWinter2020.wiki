@@ -82,3 +82,16 @@ Alex Goodall aka [pêche interdite](https://pecheinterdite.wordpress.com) aka [F
 * Favourite book (at the moment): Ready Player One, (not to be that guy but the book is literally nothing like the movie.)
 * Favourite artist(at the moment: [Thomas Ruff](https://fineartmultiple.com/blog/thomas-ruff-photography/)  
 * Favourite thing to do at the moment: Im currently building my own bike out of carbon fiber...
+
+Madison Neate aka e-ratic destroyer [Lucky Magician - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+* Likes to be addressed as: madison/she/her
+* I'm feeling cosy today (currently sat eating a pumpkin cookie next to some candles)
+* Likes: pumpkin cookies, open-minded people, new notebooks 
+* Dislikes: hatefulness, arrogance, peas
+* Favourite song (at the moment): [Kathy's song by Simon & Garfunkel](https://www.youtube.com/watch?v=fXZyDtzDJMY)
+* Favourite musicians: Paul Simon, Ariana Grande, Van Morrison, Nina Simone 
+* Favourite writer: [Dolly Alderton](https://www.penguin.co.uk/books/306/306824/everything-i-know-about-love/9780241982105.html) - very lighthearted and funny, perfect for trying to escape for a little while. 
+* Favourite book (at the moment): [Pride and Prejudice by Jane Austen](https://www.waterstones.com/book/pride-and-prejudice/jane-austen/9780141199078)
+* Favourite artist: at the moment [Wes Anderson](https://en.wikipedia.org/wiki/Fantastic_Mr._Fox_(film)) if that counts as an artist??  
+* Favourite thing to do at the moment: Go on walks with my dog and enjoy the change of season 
+
