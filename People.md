@@ -165,7 +165,7 @@ Anna Ketre aka [Thunderous Demon - via the Wu-Tang name generator](https://www.m
 * Studying: Graphic Communication Design at CSM
 * I'm feeling tired but excited
 * Likes: reading, psychology, interior design, diy, physical computing, languages, music, meeting new people...
-* Dislikes: coriander -[apparently this is due to genetics] (https://www.sbs.com.au/topics/science/humans/article/2016/04/21/your-hatred-coriander-could-have-scientific-explanation)-, people who are rude to service 
+* Dislikes: coriander [apparently this is due to genetics](https://www.sbs.com.au/topics/science/humans/article/2016/04/21/your-hatred-coriander-could-have-scientific-explanation-), people who are rude to service 
 * Favourite song (at the moment): [Cancer cover by Twenty One Pilots](https://www.youtube.com/watch?v=yw6i1SAHetc)
 * Favourite musicians: I can't choose oops, more like a song than artist kinda gal 
 * Favourite writer: Emily Brontë maybe?
