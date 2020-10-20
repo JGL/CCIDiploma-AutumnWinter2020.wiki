@@ -119,3 +119,16 @@ Anna Ketre aka [Thunderous Demon - via the Wu-Tang name generator](https://www.m
 * Favourite book (at the moment): [Gödel, Escher, Bach: An Eternal Golden Braid by D. Hofstadter](https://www.amazon.co.uk/Godel-Escher-Bach-Eternal-anniversary/dp/0140289208)
 * Favourite artist: [Polly Nor](https://pollynor.com)
 * Favourite thing to do at the moment: going on walks and hikes in and out of London!
+
+[Karoline Winzer](https://karolinewinzer.com/) aka [Irate Ambassador- via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+* Likes to be addressed as: Karoline or Karo, she/her
+* Studying: Graphic and Media Design at LCC
+* I'm feeling enthusiastic today (just got home from scouting out a new coffee shop)
+* Likes: hiking, travelling, coffee, anything to do with DIY and building, writing, design, animated movies, olives, cats, music, manhole covers
+* Dislikes: being bored, global pandemics
+* Favourite song (at the moment): [Doom Days by Bastille] (https://www.youtube.com/watch?v=IOX30CHr4JY)
+* Favourite musicians: Passenger, The Script, We The Kings, Bastille, Imagine Dragons, Green Day, ATEEZ, sometimes Mozart's operas
+* Favourite writer: Sabaa Tahir (An Ember in the Ashes), Akala (Natives), Yuval Noah Harari (Sapiens) 
+* Favourite book (at the moment): [Homo Deus by Yuval Noah Harari] or [Natives by Akala]
+* Favourite artist: Too many, but [Wes Anderson's Isle of Dogs] (https://www.youtube.com/watch?v=dt__kig8PVU) and [Olafur Eliasson](https://en.wikipedia.org/wiki/Olafur_Eliasson) come to mind!
+* Favourite thing to do at the moment: Travelling around London, taking pictures of manhole covers, and lots of random animation/photography/design projects!
