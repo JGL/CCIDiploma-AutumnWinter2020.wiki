@@ -44,7 +44,7 @@ Tilly Cullen aka [Respected Overlord - via the Wu-Tang name generator that Donal
 * Favourite artist: [Ai Wei Wei](https://en.wikipedia.org/wiki/Ai_Weiwei) or [Olafur Eliasson](https://en.wikipedia.org/wiki/Olafur_Eliasson) to name a couple.
 * Favourite thing to do at the moment: Going to see exhibitions. 
 
-[Gabrielle Ngoo] aka Baddest Bi**h aka [Mighty Samurai - via the Wu-Tang name generator](https://www.mess.be/inickgenwuname.php).
+Gabrielle Ngoo aka Baddest Bi**h aka [Mighty Samurai - via the Wu-Tang name generator](https://www.mess.be/inickgenwuname.php).
 * Likes to be addressed as: Gabrielle/she/her
 * I'm feeling tired today
 * Likes: Money, Curb your enthusiasm, Sustainability, Food, are.na [open source](https://en.wikipedia.org/wiki/Open_source)
