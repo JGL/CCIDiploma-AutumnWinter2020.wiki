@@ -146,9 +146,13 @@ Anna Ketre aka [Thunderous Demon - via the Wu-Tang name generator](https://www.m
 * Favourite thing to do at the moment: Make music playlists, cook (eat in general lol), home workouts ♫
 
 [Molly Ellison](https://molly.energy) aka [X-pert Criminal - via the Wu-Tang name generator](https://www.mess.be/inickgenwuname.php)
+
 ✰ Likes to be addressed as: Molly
-✰ Studying: Graphic Communication Design at CSM 
+
+✰ Studying: Graphic Communication Design at CSM
+ 
 ✰ I'm feeling annoyed! today
+
 ✰ Likes: 
 ✰ Dislikes: 
 ✰ Favourite song (at the moment): 
