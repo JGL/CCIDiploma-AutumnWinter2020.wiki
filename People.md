@@ -162,6 +162,7 @@ Anna Ketre aka [Thunderous Demon - via the Wu-Tang name generator](https://www.m
 
 [Rocio Rey](https://rocioreyaloe.com/) aka Ross aka [Vulgar Bastard - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 * Likes to be addressed as: Rocio/Ross/she/her
+* Studying: Graphic Communication Design at CSM
 * I'm feeling tired but excited
 * Likes: reading, psychology, interior design, diy, physical computing, languages, music, meeting new people...
 * Dislikes: coriander -[apparently this is due to genetics] (https://www.sbs.com.au/topics/science/humans/article/2016/04/21/your-hatred-coriander-could-have-scientific-explanation)-, people who are rude to service 
