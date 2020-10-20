@@ -172,3 +172,16 @@ Anna Ketre aka [Thunderous Demon - via the Wu-Tang name generator](https://www.m
 * Favourite book (at the moment): [Maybe you should talk to someone](https://www.goodreads.com/book/show/37570546-maybe-you-should-talk-to-someone)
 * Favourite artist: [Magritte](https://en.wikipedia.org/wiki/René_Magritte) 
 * Favourite thing to do at the moment: Brew some coffee first thing in the morning and lay on the sofa while having it and looking through the window
+
+Aaliyah Jackson aka [Irate Dominator - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+* Likes to be addressed as: AA/Aaliyah/she/her
+* Studying: Photography @ LCC
+* I'm feeling happy today
+* Likes: Music & The Internet
+* Dislikes: Chewing gum
+* Favourite song (at the moment): [Jai Paul - He](https://www.youtube.com/watch?v=f5DSbyl7WYs)
+* Favourite musicians: Charli XCX, Arca, Frank Ocean, Kaytranada, AG Cook, The Beatles
+* Favourite writer: 
+* Favourite book (at the moment): Harry Potter and the Goblet of Fire 
+* Favourite artist: [Aidan Zamiri ](https://aidanzamiri.com/) or [Es Devlin](https://esdevlin.com/) 
+* Favourite thing to do at the moment: Talk to friends
