@@ -185,3 +185,14 @@ Aaliyah Jackson aka [Irate Dominator - via the Wu-Tang name generator that Donal
 * Favourite book (at the moment): Harry Potter and the Goblet of Fire 
 * Favourite artist: [Aidan Zamiri ](https://aidanzamiri.com/) or [Es Devlin](https://esdevlin.com/) 
 * Favourite thing to do at the moment: Talk to friends
+
+[Ella Nelson](https://en.wikipedia.org/wiki/Ella_(name)) aka [ellaj.n](https://www.instagram.com/ellaj.n/?hl=en) aka [Bittah Desperado - via the Wu-Tang name generator](https://www.mess.be/inickgenwuname.php).
+* Likes to be addressed as: Ella/she/her
+* Studying: Fine Art at CSM
+* I'm feeling (◕‿◕✿) today
+* Likes: knit, crochet, bioplastic, socialism  
+* Dislikes: rent & mayo
+* Favourite song (at the moment): [カラカラカラのカラ - Kikuo](https://open.spotify.com/track/2LEe6g4jPbwHNDM3dJCyCF?si=3-2ul5vKRA6GGPpoI1ngxw)
+* Favourite book (at the moment): [A Girl Is a Half-formed Thing - Eimear McBride](https://g.co/kgs/aAW2Pr)
+* Favourite artist: [Jayne Parker](https://www.youtube.com/watch?v=4G9eCGvJNeM) / [Yuko Mohri](https://archive.camdenartscentre.org/archive/d/mohri) / [Mariko Mori](http://www.marthagarzon.com/contemporary_art/2011/08/mariko-mori-cybergeishas-technonolgy/) / [Patricia Piccinini](https://www.patriciapiccinini.net/477/50) / maybe?
+* Favourite thing to do at the moment: RHOBH ..sorry
