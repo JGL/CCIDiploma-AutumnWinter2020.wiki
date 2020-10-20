@@ -33,6 +33,7 @@ Mark Gotto aka Gotto aka Sparks aka [Arrogant Artist - via the Wu-Tang name gene
 
 Tilly Cullen aka [Respected Overlord - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 * Likes to be addressed as: Tilly/she/her
+* Studying: Graphic Communication Design 
 * I'm feeling happy today
 * Likes: to challenge myself but also know what I'm doing, contradicting myself and rock climbing. 
 * Dislikes: rudeness
