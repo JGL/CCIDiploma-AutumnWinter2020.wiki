@@ -139,6 +139,7 @@ Anna Ketre aka [Thunderous Demon - via the Wu-Tang name generator](https://www.m
 * Likes: beauty + skincare, fashion, music, cars, flowers, learning new things, cats, anime ✧
 * Dislikes: coriander, worms, mukbang ☠ 
 * Favourite song's (at the moment):  [St Germain - Sittin' Here](https://youtu.be/XFC_-lHWG28)  +  [Gunna - 200 FOR LUNCH / DIRTY DIANA](https://youtu.be/6lr7Q_jlm_8)  +  [Rui Da Silva - Touch Me](https://youtu.be/pEp7BR7luwM) 
+* Favourite musicians: Freddie Gibbs, Travis Scott, Robb Banks, James Blake, KAYTRANADA, Amy Winehouse, Mount Kimbie, Mall Grab, Erykah Badu, D'Angelo, Peggy Gou, The Prodigy, Jamie XX
 * Favourite writer: I do not read enough - book recommendations very welcome! ☹
 * Favourite book (at the moment): Utopia For Realists and how we can get there - Rutger Bregman ✍
 * Favourite artist (at the moment): Benedict Radcliffe + Ian Anderson + Geoffrey Drake-Brockman ✿
