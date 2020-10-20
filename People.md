@@ -57,3 +57,16 @@ Gabrielle Ngoo aka Baddest Bi**h aka [Mighty Samurai - via the Wu-Tang name gene
 * Favourite book (at the moment): [Immersive Theatres: Intimacy and Immediacy in Contemporary Performance by Josephine Machon]((https://books.google.co.uk/books/about/Immersive_Theatres.html?id=o_EcBQAAQBAJ&printsec=frontcover&source=kp_read_button&redir_esc=y#v=onepage&q&f=false))
 * Favourite artist: [pablo.rochat](https://www.instagram.com/pablo.rochat/) or [JOHN YUYI](https://www.instagram.com/johnyuyi/)  
 * Favourite thing to do at the moment: Random projects, Mixing tracks, painting, learning software, photography collabs.. 
+
+Alex Goodall aka [pêche interdite](https://pecheinterdite.wordpress.com) aka [Foolish Samurai - via the Wu-Tang name generator](https://www.mess.be/inickgenwuname.php).
+* Likes to be addressed as: Alex - he/they, either is fine
+* I'm feeling pretty tense today and also every day
+* Studying Sound Arts & Design @ LCC
+* Likes: Experimental music, tofu, quietness
+* Dislikes: Global pandemics, aubergine
+* Favourite song (at the moment): [Gay Guerrilla by Julius Eastman](https://www.youtube.com/watch?v=BOhynJVU4LM) and [The Report by Pluralone](https://orgmusiclabel.bandcamp.com/track/the-report) and [New Orphan Asylum for Spirited Deerchildren by Deerhoof](https://www.youtube.com/watch?v=TXxsz08k_2U)
+* Favourite musicians: Blonde Redhead, Pluralone, Maurice Ravel  
+* Favourite writer: [José Saramago](https://en.wikipedia.org/wiki/Jos%C3%A9_Saramago)
+* Favourite book (at the moment): [Listening, Thinking, Being: Towards an Ethics of Attunement by Lisbeth Lipari](https://www.psupress.org/books/titles/978-0-271-06332-4.html)
+* Favourite artist: [Mehreen Murtaza](https://mehreenmurtaza.tumblr.com/) or [Jennifer Walshe](http://milker.org/jenniferwalshebiography)  
+* Favourite thing to do at the moment: Zone out periodically
