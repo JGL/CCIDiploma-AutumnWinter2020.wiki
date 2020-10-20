@@ -150,13 +150,13 @@ Anna Ketre aka [Thunderous Demon - via the Wu-Tang name generator](https://www.m
 *  Likes to be addressed as: Molly she/her
 *  Studying: Graphic Communication Design at CSM
 *  I'm feeling annoyed! today
-*  Likes: eBay, having a job 
+*  Likes: eBay, having fun, finding cool art online 
 *  Dislikes: government refusing 2 financially support northern cities 
 *  Favourite song (at the moment): Babycakes by 3 Of a Kind 
-*  Favourite musician: Dawn the Apprentice Jockey
-*  Favourite writer: Harry Styles 
-*  Favourite book (at the moment): Where's Wally 
-*  Favourite artist: [Britney Spears](https://www.architecturaldigest.com/story/britney-spears-artwork-is-headed-to-a-gallery-in-france)
+*  Favourite musicians: Jungle Pussy, John Maus, Caroline Polachek, Dawn the Apprentice Jockey , Saâda Bonaire
+*  Favourite writer: 
+*  Favourite book (at the moment): Life Style by Bruce Mau 
+*  Favourite artist: [Britney Spears](https://www.architecturaldigest.com/story/britney-spears-artwork-is-headed-to-a-gallery-in-france) & John Maeda 
 *  Favourite thing to do at the moment: CHILL
 
 
