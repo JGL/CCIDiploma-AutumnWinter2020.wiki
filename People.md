@@ -83,7 +83,7 @@ Alex Goodall aka [pêche interdite](https://pecheinterdite.wordpress.com) aka [F
 * Favourite artist(at the moment: [Thomas Ruff](https://fineartmultiple.com/blog/thomas-ruff-photography/)  
 * Favourite thing to do at the moment: Im currently building my own bike out of carbon fiber...
 
-Madison Neate aka e-ratic destroyer [Lucky Magician - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+Madison Neate aka [e-ratic destroyer - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 * Likes to be addressed as: madison/she/her
 * I'm feeling cosy today (currently sat eating a pumpkin cookie next to some candles)
 * Likes: pumpkin cookies, open-minded people, new notebooks 
