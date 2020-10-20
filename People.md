@@ -28,6 +28,6 @@ Mark Gotto aka Gotto aka Sparks aka [Arrogant Artist - via the Wu-Tang name gene
 * Favourite musicians: Patrick Cowley right now
 * Favourite writer: M.R James is my current Halloween warmup
 * Favourite book (at the moment) currently reading 'House of Leaves'
-* Favourite artist: [ too many to mention ] watching a lot of Soviet era animation at the moment though(https://www.youtube.com/watch?v=_FRr-_GABuU)
+* Favourite artist: too many to mention watching a lot of [Soviet era animation at the moment though](https://www.youtube.com/watch?v=_FRr-_GABuU)
 * Favourite thing to do at the moment: I am trying to make a comic so drawing!
 
