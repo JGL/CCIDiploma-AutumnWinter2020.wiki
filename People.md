@@ -150,14 +150,14 @@ Anna Ketre aka [Thunderous Demon - via the Wu-Tang name generator](https://www.m
 *  Likes to be addressed as: Molly
 *  Studying: Graphic Communication Design at CSM
 *  I'm feeling annoyed! today
-*  Likes: 
-*  Dislikes: 
-*  Favourite song (at the moment): 
-*  Favourite musicians: 
-*  Favourite writer: 
-*  Favourite book (at the moment): 
-*  Favourite artist: 
-*  Favourite thing to do at the moment: 
+*  Likes: eBay, music, pub, hot chocolate, free trials 
+*  Dislikes: forgetting about free trials, courgettes, curfews, 22 million pounds 
+*  Favourite song (at the moment): Bennington by John Maus
+*  Favourite musicians: Mark Ronson, John Maus, Gwen Stefani, Caroline Polachek, Saâda Bonaire 
+*  Favourite writer: Harry Styles 
+*  Favourite book (at the moment): Life Style by Bruce Mau 
+*  Favourite artists: Bruce Mau & John Maeda
+*  Favourite thing to do at the moment: Harry Styles
 
 
 [Rocio Rey](https://rocioreyaloe.com/) aka Ross aka [Vulgar Bastard - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
