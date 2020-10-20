@@ -44,3 +44,14 @@ Tilly Cullen aka [Respected Overlord - via the Wu-Tang name generator that Donal
 * Favourite artist: [Ai Wei Wei](https://en.wikipedia.org/wiki/Ai_Weiwei) or [Olafur Eliasson](https://en.wikipedia.org/wiki/Olafur_Eliasson) to name a couple.
 * Favourite thing to do at the moment: Going to see exhibitions. 
 
+[Gabrielle Ngoo] aka Baddest Bi**h aka [Mighty Samurai - via the Wu-Tang name generator](https://www.mess.be/inickgenwuname.php).
+* Likes to be addressed as: Gabrielle/she/her
+* I'm feeling tired today
+* Likes: Money, Curb your enthusiasm, Sustainability, Food, are.na [open source](https://en.wikipedia.org/wiki/Open_source)
+* Dislikes: Cats, 
+* Favourite song (at the moment): [The recipe - Kendrick Lamar](https://www.youtube.com/watch?v=3lWjhgJ-aVI)
+* Favourite musicians: Skinshape, Feng Suave, 50 cent ... can go all day 
+* Favourite writer: [Elijah Anderson](https://www.google.com/search?q=elijah+anderson&oq=Elijah+Anderson&aqs=chrome.0.0j46l2j0l2j46j0l2.698j0j7&sourceid=chrome&ie=UTF-8)
+* Favourite book (at the moment): [Immersive Theatres: Intimacy and Immediacy in Contemporary Performance by Josephine Machon]((https://books.google.co.uk/books/about/Immersive_Theatres.html?id=o_EcBQAAQBAJ&printsec=frontcover&source=kp_read_button&redir_esc=y#v=onepage&q&f=false))
+* Favourite artist: [pablo.rochat](https://www.instagram.com/pablo.rochat/) or [JOHN YUYI](https://www.instagram.com/johnyuyi/)  
+* Favourite thing to do at the moment: Random projects, Mixing tracks, painting, learning software, photography collabs.. 
