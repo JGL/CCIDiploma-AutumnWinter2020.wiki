@@ -31,3 +31,15 @@ Mark Gotto aka Gotto aka Sparks aka [Arrogant Artist - via the Wu-Tang name gene
 * Favourite artist: too many to mention watching a lot of [Soviet era animation at the moment though](https://www.youtube.com/watch?v=_FRr-_GABuU)
 * Favourite thing to do at the moment: I am trying to make a comic so drawing!
 
+Tilly Cullen aka [Respected Overlord - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+* Likes to be addressed as: Tilly/she/her
+* I'm feeling happy today
+* Likes: to challenge myself but also know what I'm doing, contradicting myself and rock climbing. 
+* Dislikes: rudeness
+* Favourite song (at the moment): [Hero Takes A Fall by The Bangles](https://www.youtube.com/watch?v=YAbYsxd3ADg)
+* Favourite musicians: This changes far too often.
+* Favourite writer: Don't really have one right now.
+* Favourite book (at the moment): Hitchhiker's Guide to the Galaxy by Douglas Adams
+* Favourite artist: [Ai Wei Wei](https://en.wikipedia.org/wiki/Ai_Weiwei) or [Olafur Eliasson](https://en.wikipedia.org/wiki/Olafur_Eliasson) to name a couple.
+* Favourite thing to do at the moment: Going to see exhibitions. 
+
