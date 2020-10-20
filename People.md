@@ -145,13 +145,13 @@ Anna Ketre aka [Thunderous Demon - via the Wu-Tang name generator](https://www.m
 * Favourite artist (at the moment): Benedict Radcliffe + Ian Anderson + Geoffrey Drake-Brockman ✿
 * Favourite thing to do at the moment: Make music playlists, cook (eat in general lol), home workouts ♫
 
-[Molly Ellison✰ ](https://molly.energy) aka [X-pert Criminal - via the Wu-Tang name generator](https://www.mess.be/inickgenwuname.php)
+[Molly Ellison ✰ ](https://molly.energy) aka [**X-pert Criminal** - via the Wu-Tang name generator](https://www.mess.be/inickgenwuname.php)
 
-*  Likes to be addressed as: Molly
+*  Likes to be addressed as: Molly she/her
 *  Studying: Graphic Communication Design at CSM
 *  I'm feeling annoyed! today
-*  Likes: eBay, music, pub, hot chocolate, free trials 
-*  Dislikes: forgetting about free trials, courgettes, curfews, government refusing 2 financially support northern cities 
+*  Likes: eBay, music, pints, hot chocolate, free trials 
+*  Dislikes: forgetting about free trials, **courgettes**, curfews, government refusing 2 financially support northern cities 
 *  Favourite song (at the moment): Bennington by John Maus
 *  Favourite musicians: Mark Ronson, John Maus, Gwen Stefani, Caroline Polachek, Saâda Bonaire 
 *  Favourite writer: Harry Styles 
