@@ -151,7 +151,7 @@ Anna Ketre aka [Thunderous Demon - via the Wu-Tang name generator](https://www.m
 *  Studying: Graphic Communication Design at CSM
 *  I'm feeling annoyed! today
 *  Likes: eBay, music, pub, hot chocolate, free trials 
-*  Dislikes: forgetting about free trials, courgettes, curfews, Government refusal 2 support people in Tier 3 cities 
+*  Dislikes: forgetting about free trials, courgettes, curfews, government refusing 2 financially support northern cities 
 *  Favourite song (at the moment): Bennington by John Maus
 *  Favourite musicians: Mark Ronson, John Maus, Gwen Stefani, Caroline Polachek, Saâda Bonaire 
 *  Favourite writer: Harry Styles 
