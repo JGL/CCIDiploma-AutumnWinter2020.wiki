@@ -132,3 +132,14 @@ Anna Ketre aka [Thunderous Demon - via the Wu-Tang name generator](https://www.m
 * Favourite book (at the moment): [Homo Deus by Yuval Noah Harari] or [Natives by Akala]
 * Favourite artist: Too many, but [Wes Anderson's Isle of Dogs] (https://www.youtube.com/watch?v=dt__kig8PVU) and [Olafur Eliasson](https://en.wikipedia.org/wiki/Olafur_Eliasson) come to mind!
 * Favourite thing to do at the moment: Travelling around London, taking pictures of manhole covers, and lots of random animation/photography/design projects!
+
+[Imogen Fox](foxhotline.co.uk) _(website in process of domain change - will work soon)_ aka **X-pert Dominator** [via the Wu-Tang name generator](https://www.mess.be/inickgenwuname.php)
+* Likes to be addressed as: Imo/she/her ♡
+* I'm feeling sonder today ㋡
+* Likes: beauty + skincare, fashion, music, cars, flowers, learning new things, cats, anime ✧
+* Dislikes: coriander, worms, mukbang ☠ 
+* Favourite song's (at the moment):  [St Germain - Sittin' Here](https://youtu.be/XFC_-lHWG28)  +  [Gunna - 200 FOR LUNCH / DIRTY DIANA](https://youtu.be/6lr7Q_jlm_8)  +  [Rui Da Silva - Touch Me](https://youtu.be/pEp7BR7luwM) 
+* Favourite writer: I do not read enough - book recommendations very welcome! ☹
+* Favourite book (at the moment): Utopia For Realists and how we can get there - Rutger Bregman ✍
+* Favourite artist (at the moment): Benedict Radcliffe + Ian Anderson + Geoffrey Drake-Brockman ✿
+* Favourite thing to do at the moment: Make music playlists, cook (eat in general lol), home workouts ♫
