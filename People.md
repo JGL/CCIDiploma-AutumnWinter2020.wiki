@@ -98,7 +98,7 @@ Madison Neate aka [e-ratic destroyer - via the Wu-Tang name generator that Donal
 [Jade Pughe](https://jadeddesign.cargo.site/Home) aka jadedunicorn aka [Misunderstood Knight - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 * Likes to be addressed as: Jade/she/her
 * I'm feeling creative today, must be the iced latte (lmk if u want the recipe but it will make u poo)
-* Likes: spiralling, philosophical questions, critical thinking, plants, reading, and iced lattes as aforementioned ;)
+* Likes: spiralling, philosophical questions, critical thinking, plants, reading, sex toys, and iced lattes as aforementioned ;)
 * Dislikes: gatekeeping, mushrooms, the gender binary, men (but NoT aLl MeN)
 * Favourite song (at the moment): [Moment by Lildeath](https://open.spotify.com/track/2JKIYl8KaAMzOR1dIzEO5f?si=IDDlGe8YQjKzgA6pC_BEsQ) idk it makes me imagine running through the rain, which I'd do if I wasn't terrified of being murdered x
 * Favourite musicians: Grimes, Lady Gaga, Charli XCX, Ashnikko, Doja Cat, 100 gecs, Princess Nokia, SOPHIE, Shygirl, Miley Cyrus 
