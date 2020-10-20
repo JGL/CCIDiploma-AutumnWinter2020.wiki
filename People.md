@@ -158,3 +158,16 @@ Anna Ketre aka [Thunderous Demon - via the Wu-Tang name generator](https://www.m
 *  Favourite book (at the moment): 
 *  Favourite artist: 
 *  Favourite thing to do at the moment: 
+
+
+[Rocio Rey](https://rocioreyaloe.com/) aka Ross aka [Vulgar Bastard - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+* Likes to be addressed as: Rocio/Ross/she/her
+* I'm feeling tired but excited
+* Likes: reading, psychology, interior design, diy, physical computing, languages, music, meeting new people...
+* Dislikes: coriander -[apparently this is due to genetics] (https://www.sbs.com.au/topics/science/humans/article/2016/04/21/your-hatred-coriander-could-have-scientific-explanation)-, people who are rude to service 
+* Favourite song (at the moment): [Cancer cover by Twenty One Pilots](https://www.youtube.com/watch?v=yw6i1SAHetc)
+* Favourite musicians: I can't choose oops, more like a song than artist kinda gal 
+* Favourite writer: Emily Brontë maybe?
+* Favourite book (at the moment): [Maybe you should talk to someone](https://www.goodreads.com/book/show/37570546-maybe-you-should-talk-to-someone)
+* Favourite artist: [Magritte](https://en.wikipedia.org/wiki/René_Magritte) 
+* Favourite thing to do at the moment: Brew some coffee first thing in the morning and lay on the sofa while having it and looking through the window
