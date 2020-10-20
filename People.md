@@ -144,3 +144,16 @@ Anna Ketre aka [Thunderous Demon - via the Wu-Tang name generator](https://www.m
 * Favourite book (at the moment): Utopia For Realists and how we can get there - Rutger Bregman ✍
 * Favourite artist (at the moment): Benedict Radcliffe + Ian Anderson + Geoffrey Drake-Brockman ✿
 * Favourite thing to do at the moment: Make music playlists, cook (eat in general lol), home workouts ♫
+
+[Molly Ellison](https://molly.energy) aka [X-pert Criminal - via the Wu-Tang name generator](https://www.mess.be/inickgenwuname.php)
+✰ Likes to be addressed as: Molly
+✰ Studying: Graphic Communication Design at CSM 
+✰ I'm feeling annoyed! today
+✰ Likes: 
+✰ Dislikes: 
+✰ Favourite song (at the moment): 
+✰ Favourite musicians: 
+✰ Favourite writer: 
+✰ Favourite book (at the moment): 
+✰ Favourite artist: 
+✰ Favourite thing to do at the moment: 
