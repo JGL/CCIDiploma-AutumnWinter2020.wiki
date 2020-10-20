@@ -70,3 +70,15 @@ Alex Goodall aka [pêche interdite](https://pecheinterdite.wordpress.com) aka [F
 * Favourite book (at the moment): [Listening, Thinking, Being: Towards an Ethics of Attunement by Lisbeth Lipari](https://www.psupress.org/books/titles/978-0-271-06332-4.html)
 * Favourite artist: [Mehreen Murtaza](https://mehreenmurtaza.tumblr.com/) or [Jennifer Walshe](http://milker.org/jenniferwalshebiography)  
 * Favourite thing to do at the moment: Zone out periodically
+
+[Josef Murmann](https://www.josefmurmannart.co.uk/) aka Midnight Menace via Wu-tang clan generator.
+* Likes to be addressed as: Joe/he/him
+* I'm feeling amped today
+* Likes: track cycling, suculent plants, photography, practicing keytar, anything analouge 
+* Dislikes: overuse of emojis
+* Favourite song (at the moment): [Only tomorow - MBV](https://youtu.be/FAWl6YeCN_w?t=305)
+* Favourite musicians: MBV 
+* Favourite writer: Douglas Adams
+* Favourite book (at the moment): Ready Player One, (not to be that guy but the book is literally nothing like the movie.)
+* Favourite artist(at the moment: [Thomas Ruff](https://fineartmultiple.com/blog/thomas-ruff-photography/)  
+* Favourite thing to do at the moment: Im currently building my own bike out of carbon fiber...
