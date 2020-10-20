@@ -9,3 +9,12 @@
 * Favourite book (at the moment): [How to Read Water by Tristan Gooley](https://www.naturalnavigator.com/how-to-read-water/)
 * Favourite artist: [Agnes Martin](https://en.wikipedia.org/wiki/Agnes_Martin) or [Annie Albers](https://en.wikipedia.org/wiki/Anni_Albers)  
 * Favourite thing to do at the moment: Run! I've been doing my [Couch to 5k](https://www.bbc.co.uk/programmes/articles/2BN5HYHCwVPS1Krvzsk5wB2/the-couch-to-5k-challenge-makeyourmove) for the second time on lockdown, after I got injured
+
+[Mark Gotto] aka Gotto aka Sparks aka [Arrogant Artist - via the Wu-Tang name generator](https://www.mess.be/inickgenwuname.php).
+* Likes to be addressed as: Mark
+* I'm feeling shiny today
+* Likes: To pretend I'm fancy... (and learning coding of course!)
+* Dislikes: Jellied eels
+* Favourite song (atm): [Feelin' Bad Blues by Ry Cooder](https://www.youtube.com/watch?v=Ga6RAwIMxD4&ab_channel=RyCooder-Topic)
+* Finds it so hard to pick favourites!!
+* Favourite thing to do at the moment: Boxing. Have only just started working pads with a friend but it's really fun and a hell of a workout!
