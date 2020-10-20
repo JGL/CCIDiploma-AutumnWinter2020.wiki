@@ -157,7 +157,7 @@ Anna Ketre aka [Thunderous Demon - via the Wu-Tang name generator](https://www.m
 *  Favourite writer: Harry Styles 
 *  Favourite book (at the moment): Life Style by Bruce Mau 
 *  Favourite artists: Bruce Mau & John Maeda
-*  Favourite thing to do at the moment: Harry Styles
+*  Favourite thing to do at the moment: CHILL
 
 
 [Rocio Rey](https://rocioreyaloe.com/) aka Ross aka [Vulgar Bastard - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
