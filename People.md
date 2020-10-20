@@ -18,3 +18,16 @@ Mark Gotto aka Gotto aka Sparks aka [Arrogant Artist - via the Wu-Tang name gene
 * Favourite song (atm): [Feelin' Bad Blues by Ry Cooder](https://www.youtube.com/watch?v=Ga6RAwIMxD4&ab_channel=RyCooder-Topic)
 * Finds it so hard to pick favourites!!
 * Favourite thing to do at the moment: Boxing. Have only just started working pads with a friend but it's really fun and a hell of a workout!
+
+[Catherine Chambers](https://catchambers07.com) aka Cat aka [Amateur Criminal - via the Wu-Tang name generator](https://www.mess.be/inickgenwuname.php).
+* Likes to be addressed as: Cat/She/Her
+* I'm feeling guilty for not watering my plants today
+* Likes: cats, Bob's Burgers, making musack, staying up late
+* Dislikes: fascism, racism, homophobia, misogyny, people who say they dislike cats
+* Favourite song (at the moment): Shalor - Im in love
+* Favourite musicians: Patrick Cowley right now
+* Favourite writer: M.R James is my current Halloween warmup
+* Favourite book (at the moment) currently reading 'House of Leaves'
+* Favourite artist: [ too many to mention ] watching a lot of Soviet era animation at the moment though
+* Favourite thing to do at the moment: I am trying to make a comic so drawing!
+
