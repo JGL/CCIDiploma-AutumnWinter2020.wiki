@@ -116,6 +116,6 @@ Anna Ketre aka [Thunderous Demon - via the Wu-Tang name generator](https://www.m
 * Favourite song (at the moment): [Blind Man by Xavier Omär](https://open.spotify.com/track/0DQQRJ4sR3pxwom9L7D7QR?autoplay=true)
 * Favourite musicians: Corbin, Danger Incorporated
 * Favourite writer: Samuel Beckett
-* Favourite book (at the moment): Gödel, Escher, Bach: An Eternal Golden Braid by D. Hofstadter
-* Favourite artist: [Polly Nor] (https://pollynor.com)
+* Favourite book (at the moment): [Gödel, Escher, Bach: An Eternal Golden Braid by D. Hofstadter](https://www.amazon.co.uk/Godel-Escher-Bach-Eternal-anniversary/dp/0140289208)
+* Favourite artist: [Polly Nor](https://pollynor.com)
 * Favourite thing to do at the moment: going on walks and hikes in and out of London!
