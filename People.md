@@ -17,6 +17,8 @@ Mark Gotto aka Gotto aka Sparks aka [Arrogant Artist - via the Wu-Tang name gene
 * Dislikes: Jellied eels
 * Favourite song (atm): [Feelin' Bad Blues by Ry Cooder](https://www.youtube.com/watch?v=Ga6RAwIMxD4&ab_channel=RyCooder-Topic)
 * Finds it so hard to pick favourites!!
+* Currently reading: Just My Type by Simon Garfield
+* Also referencing A Smile in the Mind a lot right now with great graphic artists such as Paul Rand, Noma Bar, Christoph Niemann, Sarah Illenberger, Milton Glaser and Alan Fletcher
 * Favourite thing to do at the moment: Boxing. Have only just started working pads with a friend but it's really fun and a hell of a workout!
 
 [Catherine Chambers](https://catchambers07.com) aka Cat aka [Amateur Criminal - via the Wu-Tang name generator](https://www.mess.be/inickgenwuname.php).
