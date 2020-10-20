@@ -108,12 +108,12 @@ Madison Neate aka [e-ratic destroyer - via the Wu-Tang name generator that Donal
 * Favourite thing to do at the moment: Cook! Especially while listening to this podcast x
 (https://open.spotify.com/show/1s7eAUMUCE3klnBA0oZJzI?si=pSSx5f50S2-oN7SzaiF8nw)
 
-Anna Ketre aka Thunderous Demon - via the Wu-Tang name generator.
+Anna Ketre aka [Thunderous Demon - via the Wu-Tang name generator](https://www.mess.be/inickgenwuname.php).
 * Likes to be addressed as: Anna/she/her
 * I'm feeling hungry today
 * Likes: hiking, end-of-season sales, bread and butter
 * Dislikes: sugar in tea, Amazon's website design
-* Favourite song (at the moment): [Blind Man by Xavier Omär] (https://open.spotify.com/track/0DQQRJ4sR3pxwom9L7D7QR?autoplay=true)
+* Favourite song (at the moment): [Blind Man by Xavier Omär](https://open.spotify.com/track/0DQQRJ4sR3pxwom9L7D7QR?autoplay=true)
 * Favourite musicians: Corbin, Danger Incorporated
 * Favourite writer: Samuel Beckett
 * Favourite book (at the moment): Gödel, Escher, Bach: An Eternal Golden Braid by D. Hofstadter
