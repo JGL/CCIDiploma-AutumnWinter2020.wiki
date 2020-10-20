@@ -95,3 +95,16 @@ Madison Neate aka [e-ratic destroyer - via the Wu-Tang name generator that Donal
 * Favourite artist: at the moment [Wes Anderson](https://en.wikipedia.org/wiki/Fantastic_Mr._Fox_(film)) if that counts as an artist??  
 * Favourite thing to do at the moment: Go on walks with my dog and enjoy the change of season 
 
+[Jade Pughe](https://jadeddesign.cargo.site/Home) aka jadedunicorn aka [Misunderstood Knight - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+* Likes to be addressed as: Jade/she/her
+* I'm feeling creative today, must be the iced latte (lmk if u want the recipe but it will make u poo)
+* Likes: spiralling, philosophical questions, critical thinking, plants, reading, and iced lattes as aforementioned ;)
+* Dislikes: gatekeeping, mushrooms, the gender binary, men (but NoT aLl MeN)
+* Favourite song (at the moment): [Moment by Lildeath](spotify:track:2JKIYl8KaAMzOR1dIzEO5f) idk it makes me imagine running through the rain, which I'd do if I wasn't terrified of being murdered x
+* Favourite musicians: Grimes, Lady Gaga, Charli XCX, Ashnikko, Doja Cat, 100 gecs, Princess Nokia, SOPHIE, Shygirl, Miley Cyrus 
+* Favourite writer: [Scarlett Curtis](https://en.wikipedia.org/wiki/Scarlett_Curtis)
+* Favourite book (at the moment): [Everything I Know About Love](https://www.amazon.co.uk/Everything-I-Know-About-Love/dp/0241322715)
+* Favourite artist: [Wednesday Holmes](https://www.instagram.com/hellomynameiswednesday/?hl=en) or [Aorists](https://www.instagram.com/aorists/?hl=en) or [me] 
+* Favourite thing to do at the moment: Cook! Especially while listening to this podcast x
+(spotify:show:1s7eAUMUCE3klnBA0oZJzI)
+
