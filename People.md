@@ -218,5 +218,5 @@ Farjana Choudhury aka Fudge [Annoyin� OverlorD - via the Wu-Tang name generato
 * Favourite musicians: Chanmina, Alan Walker, Seventeen, Dreamcatcher etc. 
 * Favourite writer: Ah...I think I should read more...LOL
 * Favourite book (at the moment): [Twas the Nightshift Before Christmas by Adam Kay](https://www.google.com/search?q=Twas+the+Nightshift+Before+Christmas+by+Adam+Kay&oq=Twas+the+Nightshift+Before+Christmas+by+Adam+Kay&aqs=chrome..69i57.639j0j1&sourceid=chrome&ie=UTF-8)
-* Favourite artist: [Kenji Kawakami] (https://www.chindogu.com/?page_id=152)
+* Favourite artist: [Kenji Kawakami](https://www.chindogu.com/?page_id=152)
 * Favourite thing to do at the moment: Play games! Especially Valorant (If you can carry me to radiant, message me XD), anything to do with TFL and the Underground
