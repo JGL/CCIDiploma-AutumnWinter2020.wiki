@@ -335,3 +335,16 @@ Franki Callard aka [X-cessive Menace - Via the Wu-Tang name generator](https://w
 * Favourite book : [Diary of an Oxygen Thief](https://en.wikipedia.org/wiki/Diary_of_an_Oxygen_Thief)
 * Favourite artists (at the moment) : [Horatiu Sava](https://horatiusava.com/?lang=en), [Hayahisa Tomiyasu](http://www.tomiyasuhayahisa.com/ttp/), [Yuichiro Tamaki](https://yuichirotamaki.com)
 * Favourite thing to do at the moment : Buy stuff I don't need
+
+Tom Dear aka [Zexy Criminal - via the Wu-Tang name generator](https://www.mess.be/inickgenwuname.php)
+* Likes to be addressed as: Tom/Thomas. He/him
+* Studying: Illustration at Camberwell
+* I'm feeling awake today
+* Likes: sleep.. and lots of it. Oh and cats
+* Dislikes: the gym, home D.I.Y, when the dog tries to run whilst he’s on the lead.
+* Favourite song: (at the moment): [Mango by Sevana](https://www.youtube.com/watch?v=x-yeBrtOeek)
+* Favourite musicians: don’t have any, just go by songs
+* Favourite writer: [Vidyamala Burch](https://en.wikipedia.org/wiki/Vidyamala_Burch)
+* Favourite book (at the moment): Wherever You Go, There You Are by Jon Kabat-Zinn
+* Favourite artist: [Dave Davey](http://www.davedavey.co.uk/) or [Andrea Turvey](http://www.andreaturveyillustration.com/)
+* Favourite thing to do at the moment: read or watch reviews for items I want but don’t need or can’t afford
