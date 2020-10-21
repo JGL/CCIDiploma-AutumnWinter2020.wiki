@@ -284,3 +284,16 @@ Georgina Pratt aka [Wicked Worlock via the Wu-Tang name generator](https://www.
 * Favourite writer/book (at the moment): Sarah J. Maas - A Court of Thorns and Roses Series
 * Favourite creative ppl: [David Wise](https://www.instagram.com/david_wise/?hl=en), [Ciara Phillips](https://www.ciaraphillips.com/), [Patrick Thomas](https://patrickthomas.com/), [HATO](https://hato.co/), [SPIN](https://spin.co.uk/).
 * Favourite thing to do at the moment: people-watch, talk to my plants, scroll through the [G.F smith website](https://www.gfsmith.com/) + sleep.
+
+Yumé Watanabe aka [B-loved Overlord - via the Wu-Tang name generator](https://www.mess.be/inickgenwuname.php).
+* Likes to be addressed as: Yumé/she/her
+* Studying: Graphic Communication Design @ CSM
+* I'm feeling motivated today
+* Likes: Daydreaming, Autumn, Vintage clothes 
+* Dislikes: fast fashion, closed-mindedness 
+* Favourite song (at the moment): [Bon Acteur by Lous and the Yakuza](https://www.youtube.com/watch?v=VWtEP3Uc8A8)
+* Favourite musicians: FKA Twigs, Peggy Gou, Tame impala 
+* Favourite writer: [George Orwell](https://en.wikipedia.org/wiki/George_Orwell)
+* Favourite book (at the moment): [The Futurological Congress](https://en.wikipedia.org/wiki/The_Futurological_Congress)
+* Favourite artist: [Do Ho Suh](https://en.wikipedia.org/wiki/Do_Ho_Suh),  [Ikko Tanaka](https://www.itsnicethat.com/articles/ikko-tanaka)  
+* Favourite thing to do at the moment: Making espresso martini and fermenting everything - Kombucha, kimchi etc... 
