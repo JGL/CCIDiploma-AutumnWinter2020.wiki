@@ -234,3 +234,16 @@ Farjana Choudhury aka Fudge [Annoyin� OverlorD - via the Wu-Tang name generato
 * Favourite book (at the moment): Brave new world by Aldous Huxley. 
 * Favourite artist: My friends and collaborators. 
 * Favourite thing to do at the moment: Learn bb learn. Its nice to have structure ya know. Working on projects etc. 
+
+
+Linda Cebecauerova aka Linda Cebe [Insane Conqueror - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+* Likes to be addressed as: Linda/She/Her
+* I'm feeling sleepy today
+* Likes: calmness, hot chocolate, street dance, reading fiction, sending postcards
+* Dislikes: being inconsiderate, country music, tomato soup
+* Favourite song (at the moment): [King Gizzard & The Lizard Wizard - People-Vultures](https://www.youtube.com/watch?v=6f78_Tf4Tdk&t=46s&ab_channel=FlightlessRecords)
+* Favourite musicians: Alt-j, Gorillaz, Jamiroquai, Boards of Canada, Zrní, BTS, ... 
+* Favourite writer: Albert Camus
+* Favourite book (at the moment): The Little Prince - Antoine de Saint-Exupéry
+* Favourite artist: Alexandra Cook, Magritte, Bridget Riley, Stephan Sagmeister
+* Favourite thing to do at the moment: Going on cosy autumnal walks
