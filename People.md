@@ -310,3 +310,15 @@ Agata Slomka aka [X-cessive Madman - via the Wu-Tang name generator that Donald 
 * Favourite book (at the moment): [21 Lessons for the 21st Century by Yuval Noah Harari](https://en.wikipedia.org/wiki/21_Lessons_for_the_21st_Century)
 * Favourite artist: [Nam June Paik](https://www.tate.org.uk/art/artists/nam-june-paik-6380), [Marina Abramović](https://en.wikipedia.org/wiki/Marina_Abramović), [Henri Matisse](https://en.wikipedia.org/wiki/Henri_Matisse), [Keiken](https://www.instagram.com/_keiken_/?hl=pl)
 * Favourite thing to do at the moment: Watching dogs at farmers’ markets, making butternut squash soup, yoga in the morning
+
+Kajal Mistry aka [Dynamic Worlock – via the Wu-Tang name generator](https://www.mess.be/inickgenwuname.php).
+* Likes to be addressed as : Kajal/she/her
+* I’m feeling a bit hyper today..!
+* Studying : Illustration at Camberwell
+* Likes : all the dogs, coffee, the Simpsons, PLANTS, sewing, cheese
+* Dislikes : vegan cheese, moths, Matt Lucas on Bake Off (grrr)
+* Favourite song (at the moment) : [Why Do I Try by Enjoy]( https://www.youtube.com/watch?v=r-iQlwAUq6U)
+* Favourite musicians : Puzzle, Connan Mockasin, The Garden, John Maus, Khruangbin (ask me again in a week)
+* Favourite book : I’d rather watch the film hehee ;)
+* Favourite artists (at the moment) : [Evan M Cohen](http://www.evanmcohen.com/), [Marc Majewski](https://www.marc-majewski.com/), [Sarah Hingley](https://www.instagram.com/sazzsquatch/?hl=en) !
+* Favourite thing to do at the moment : sewing :)))
