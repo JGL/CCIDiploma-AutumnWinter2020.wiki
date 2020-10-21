@@ -220,3 +220,17 @@ Farjana Choudhury aka Fudge [Annoyin� OverlorD - via the Wu-Tang name generato
 * Favourite book (at the moment): [Twas the Nightshift Before Christmas by Adam Kay](https://www.google.com/search?q=Twas+the+Nightshift+Before+Christmas+by+Adam+Kay&oq=Twas+the+Nightshift+Before+Christmas+by+Adam+Kay&aqs=chrome..69i57.639j0j1&sourceid=chrome&ie=UTF-8)
 * Favourite artist: [Kenji Kawakami](https://www.chindogu.com/?page_id=152)
 * Favourite thing to do at the moment: Play games! Especially Valorant (If you can carry me to radiant, message me XD), anything to do with TFL and the Underground
+
+
+[Karl Murphy](www.karljmurphy.com) aka Profound Killah - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino.
+Likes to be addressed as: Karl/They/Them
+Studying: Fine Art at CSM
+I'm feeling excited about the diploma!
+Likes: reading, painting, collaboration, philosophy, performance, community.
+Dislikes: inconsiderate people, intolerence, performativity. 
+Favourite song (at the moment): Hustle by Sundara Karma 
+Favourite musicians: The Ninth Wave, Sundara Karma, Bowie, Boy Harsher, Tori Amos, Patrick Wolf, Tears for fears, many others. 
+Favourite writer: Quentin Crisp. 
+Favourite book (at the moment): Brave new world by Aldous Huxley. 
+Favourite artist: My friends and collaborators. 
+Favourite thing to do at the moment: Learn bb learn. Its nice to have structure ya know. Working on projects etc. 
