@@ -211,7 +211,6 @@ William Brooks aka Wacko Prophet [via the Wu-Tang name generator that Donald Glo
 
 Farjana Choudhury aka Fudge [Annoyin� OverlorD - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 * Likes to be addressed as: Farjana/Fudge/She/Her
-* Studying: Product Design at CSM
 * I'm feeling sleepy from playing games all night
 * Likes: cats, video games, trains, lemons & anything sour
 * Dislikes: creepy crawlies, ginger, toxic people
