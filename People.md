@@ -348,3 +348,16 @@ Tom Dear aka [Zexy Criminal - via the Wu-Tang name generator](https://www.mess.b
 * Favourite book (at the moment): Wherever You Go, There You Are by [Jon Kabat-Zinn](https://en.wikipedia.org/wiki/Jon_Kabat-Zinn)
 * Favourite artist: [Dave Davey](http://www.davedavey.co.uk/) or [Andrea Turvey](http://www.andreaturveyillustration.com/)
 * Favourite thing to do at the moment: read or watch reviews for items I want but don’t need or can’t afford
+
+Tom Hagan aka [Smilin� Killah – via the Wu-Tang name generator](https://www.mess.be/inickgenwuname.php).
+* Likes to be addressed as: Tommy / Tom / Thomas / T-bone
+* Studying: Graphic and Media Design at LCC
+* I'm feeling: At peace and powerful
+* Likes: Meditation, film, pints
+* Dislikes: Large group socialising
+* Favourite song (as in, right now this second): [Everything Counts – Depeche Mode](https://www.youtube.com/watch?v=1t-gK-9EIq4)
+* Favourite musicians (Too hard. Touching most bases): Gustav Mahler, Morrissey, Henri Mancini, The Cramps. 
+* Currently reading: The Origins and History of Consciousness — Erich Neumann
+* Favourite writer(s): [Jerry Seinfeld & Larry David ;)](https://en.wikipedia.org/wiki/Seinfeld)
+* Favourite artist: Mark Rothko, Franz Kline, Edward Hopper
+* Favourite thing to do at the moment: Building a guitar. I'm obsessed.
