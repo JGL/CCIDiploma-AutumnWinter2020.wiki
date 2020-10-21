@@ -356,7 +356,7 @@ Tom Hagan aka [Smilin� Killah – via the Wu-Tang name generator](https://www.
 * Likes: Meditation, film, pints
 * Dislikes: Large group socialising
 * Favourite song (as in, right now this second): [Everything Counts – Depeche Mode](https://www.youtube.com/watch?v=1t-gK-9EIq4)
-* Favourite musicians (Too hard. Touching most bases): Gustav Mahler, Morrissey, Henri Mancini, The Cramps. 
+* Favourite musicians (Too hard. Touching most bases): Gustav Mahler, Morrissey, Henry Mancini, The Cramps. 
 * Currently reading: The Origins and History of Consciousness — Erich Neumann
 * Favourite writer(s): [Jerry Seinfeld & Larry David ;)](https://en.wikipedia.org/wiki/Seinfeld)
 * Favourite artist: Mark Rothko, Franz Kline, Edward Hopper
