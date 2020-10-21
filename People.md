@@ -208,3 +208,15 @@ William Brooks aka Wacko Prophet [via the Wu-Tang name generator that Donald Glo
 * Favourite book (at the moment): [The Mask of Dimitrios by Eric Ambler]
 * Favourite artist: (at the moment) [Barnett Newman](https://www.moma.org/artists/4285) & [Tomas Saraceno] ( https://studiotomassaraceno.org/ )
 * Favourite thing to do at the moment: My two recent obssessions since lockdown have been: collecting High-Res Audio Files of Albums/rarities for media library (Recently bought 28TB HDD), & completing my Intermediate Radio License (https://en.wikipedia.org/wiki/Amateur_radio)
+
+Farjana Choudhury aka Fudge [Annoyin� OverlorD - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+* Likes to be addressed as: Farjana/Fudge/She/Her
+* I'm feeling sleepy from playing games all night
+* Likes: cats, video games, trains, lemons & anything sour
+* Dislikes: creepy crawlies, ginger, toxic people
+* Favourite song (at the moment): [GIANTS - True Damage](https://open.spotify.com/track/5C0ivQMxes2lWuOANhvVAm?si=SSdn6DN5Q-W9qT8Qk_oYiA)
+* Favourite musicians: Chanmina, Alan Walker, Seventeen, Dreamcatcher etc. 
+* Favourite writer: Ah...I think I should read more...LOL
+* Favourite book (at the moment): [Twas the Nightshift Before Christmas by Adam Kay](https://www.google.com/search?q=Twas+the+Nightshift+Before+Christmas+by+Adam+Kay&oq=Twas+the+Nightshift+Before+Christmas+by+Adam+Kay&aqs=chrome..69i57.639j0j1&sourceid=chrome&ie=UTF-8)
+* Favourite artist: [Kenji Kawakami] (https://www.chindogu.com/?page_id=152)
+* Favourite thing to do at the moment: Play games! Especially Valorant (If you can carry me to radiant, message me XD), anything to do with TFL and the Underground
