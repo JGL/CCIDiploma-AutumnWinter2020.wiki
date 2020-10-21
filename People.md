@@ -196,3 +196,15 @@ Aaliyah Jackson aka [Irate Dominator - via the Wu-Tang name generator that Donal
 * Favourite book (at the moment): [A Girl Is a Half-formed Thing - Eimear McBride](https://g.co/kgs/aAW2Pr)
 * Favourite artist: [Jayne Parker](https://www.youtube.com/watch?v=4G9eCGvJNeM) / [Yuko Mohri](https://archive.camdenartscentre.org/archive/d/mohri) / [Mariko Mori](http://www.marthagarzon.com/contemporary_art/2011/08/mariko-mori-cybergeishas-technonolgy/) / [Patricia Piccinini](https://www.patriciapiccinini.net/477/50) / maybe?
 * Favourite thing to do at the moment: RHOBH ..sorry
+
+William Brooks aka Wacko Prophet [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+* Likes to be addressed as: Will/William/he/him
+* I'm feeling tired from revision.
+* Likes: Rugby, Oxygen, Outdoors, Celtic Sea, Radio Comms, FOSS [free open source software],
+* Dislikes: Animal-products, Pollution, My RF Physics Revision
+* Favourite song (at the moment): ['Theme From M*A*S*H (Suicide Is Painless)' by Manic Street Preachers](https://www.youtube.com/watch?v=y11f8Oc25AI)
+* Favourite musicians: [There's too many; have Terebytes of music on shucked drives] Manic Street Preachers, Richard Hawley, Talking Heads, Smashing Pumpkins, Sonic Youth, Dead Kennedy's, Pearl Jam, Depeche Mode etc etc etc
+* Favourite writer:Tie between [Eric Ambler] for his crime novels, and [E.M. Forster] for his 1909 scifi 'The Machine Stops' (https://www.wired.com/2010/11/1101em-forster-machine-stops/)
+* Favourite book (at the moment): [The Mask of Dimitrios by Eric Ambler]
+* Favourite artist: (at the moment) [Barnett Newman](https://www.moma.org/artists/4285) & [Tomas Saraceno] ( https://studiotomassaraceno.org/ )
+* Favourite thing to do at the moment: My two recent obssessions since lockdown have been: collecting High-Res Audio Files of Albums/rarities for media library (Recently bought 28TB HDD), & completing my Intermediate Radio License (https://en.wikipedia.org/wiki/Amateur_radio)
