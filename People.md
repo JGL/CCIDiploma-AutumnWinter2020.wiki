@@ -297,3 +297,16 @@ Yumé Watanabe aka [B-loved Overlord - via the Wu-Tang name generator](https://w
 * Favourite book (at the moment): [The Futurological Congress](https://en.wikipedia.org/wiki/The_Futurological_Congress)
 * Favourite artist: [Do Ho Suh](https://en.wikipedia.org/wiki/Do_Ho_Suh),  [Ikko Tanaka](https://www.itsnicethat.com/articles/ikko-tanaka)  
 * Favourite thing to do at the moment: Making espresso martini and fermenting everything - Kombucha, kimchi etc... 
+
+Agata Slomka aka [X-cessive Madman - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+* Likes to be addressed as: Agata/she/her
+* Studying: Design for Art Direction at LCC
+* Feeling slightly stressed and not very creative, definitely need of some more vitamin D.
+* Likes: animals, philosophy, going to galleries, cooking (and eating), oat milk and plants!!
+* Dislikes: storm, carrot juice and planes
+* Favourite song (at the moment): impossible to choose but currently listening to: [Sola by Nina Cobham](https://www.youtube.com/watch?v=YdQQaOF1VpQ)
+* Favourite musicians: sooo many: Tyler the Creator, Mahalia, SOPHIE, Arca, J. Cole, IAMDDB, BROCKHAMPTON, Drake…
+* Favourite writer: [Jean-Paul Sartre](https://en.wikipedia.org/wiki/Jean-Paul_Sartre), [George Orwell](https://en.wikipedia.org/wiki/George_Orwell), [Omar Kholeif](http://www.omarkholeif.com), [Olga Tokarczuk](https://en.wikipedia.org/wiki/Olga_Tokarczuk)
+* Favourite book (at the moment): [21 Lessons for the 21st Century by Yuval Noah Harari](https://en.wikipedia.org/wiki/21_Lessons_for_the_21st_Century)
+* Favourite artist: [Nam June Paik](https://www.tate.org.uk/art/artists/nam-june-paik-6380), [Marina Abramović](https://en.wikipedia.org/wiki/Marina_Abramović), [Henri Matisse](https://en.wikipedia.org/wiki/Henri_Matisse), [Keiken](https://www.instagram.com/_keiken_/?hl=pl)
+* Favourite thing to do at the moment: Watching dogs at farmers’ markets, making butternut squash soup, yoga in the morning
