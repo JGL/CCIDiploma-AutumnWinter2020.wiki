@@ -247,3 +247,15 @@ Linda Cebecauerova aka Linda Cebe aka [Insane Conqueror - via the Wu-Tang name g
 * Favourite book (at the moment): The Little Prince - Antoine de Saint-Exupéry
 * Favourite artist: Alexandra Cook, Magritte, Bridget Riley, Stephan Sagmeister
 * Favourite thing to do at the moment: Going on cosy autumnal walks
+
+Guy Ronen aka [Amazing Bandit - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+* Likes to be addressed as: guy/he/him/they/them
+* I'm feeling tired today
+* Likes: movement, generosity, absurdity, the Mediterranean  
+* Dislikes: berries, strong wind, stagnation
+* Favourite song (at the moment): [Unorthodox Elements by Jlin](https://jlin.bandcamp.com/track/unorthodox-elements)
+* Favourite musicians: Maral, Moor Mother, Saint Abdullah,  Loraine James, Jenny Hval
+* Favourite writers: Kathy Acker, Mahmoud Darwish, Franz Kafka
+* Favourite book (at the moment): On Hell - Johanna Hedva
+* Favourite artist: Ghislaine Leung, Tai Shani, Evan Ifekoya, Adrian Piper
+* Favourite thing to do at the moment: Cooking cozy food from scratch
