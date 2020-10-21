@@ -279,7 +279,7 @@ Georgina Pratt aka [Wicked Worlock via the Wu-Tang name generator](https://www.
 * I'm feeling :thought_balloon: today
 * Likes: plants, herbal tea, recycled paper, the smell of freshly cut grass, [Risography](https://en.wikipedia.org/wiki/Risography) + keeping things simple.
 * Dislikes: spiders (big nope), bananas (ew) + when you accidentally step in a puddle and your socks get wet (much sad).
-* Favourite song (that always puts me in a good mood): [You Make My Dreams Come True](https://open.spotify.com/track/4o6BgsqLIBViaGVbx5rbRk?si=YbXxM2BdThe0sHDCr67r7g) - Daryl Hall & John Oates 
+* Favourite song (that always puts me in a good mood): [You Make My Dreams Come True - Daryl Hall & John Oates](https://open.spotify.com/track/4o6BgsqLIBViaGVbx5rbRk?si=YbXxM2BdThe0sHDCr67r7g)
 * Favourite musicians (currently listening to): Hayley Williams, Grimes, Lady Gaga, CaveTown, FKA twigs, Oliver Tree, Joji.
 * Favourite writer/book (at the moment): Sarah J. Maas - A Court of Thorns and Roses Series
 * Favourite creative ppl: [David Wise](https://www.instagram.com/david_wise/?hl=en), [Ciara Phillips](https://www.ciaraphillips.com/), [Patrick Thomas](https://patrickthomas.com/), [HATO](https://hato.co/), [SPIN](https://spin.co.uk/).
