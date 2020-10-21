@@ -259,3 +259,17 @@ Guy Ronen aka [Amazing Bandit - via the Wu-Tang name generator that Donald Glove
 * Favourite book (at the moment): On Hell - Johanna Hedva
 * Favourite artist: Ghislaine Leung, Tai Shani, Evan Ifekoya, Adrian Piper
 * Favourite thing to do at the moment: Cooking cozy food from scratch
+
+Ben Kinnear Jones aka [Quiet Criminal via the Wu-Tang name generator](https://www.mess.be/inickgenwuname.php).
+* Likes to be addressed as: Ben/he/him
+* Studying: Drawing at Camberwell
+* I'm feeling good today
+* Likes: Cooking, skating and music  
+* Dislikes: Shellfish, ignorance and rough tarmac
+* Favourite song (at the moment): [Roni Size - New Forms](https://www.youtube.com/watch?v=hFiAK4fD6Mk)
+* Favourite musicians: Spirit, Massive Attack and Mad Professor to name a few
+* Favourite writer: [Haruki Murakami](https://www.harukimurakami.com/)
+* Favourite book (at the moment): [Hyperspace by Michio Kaku](https://en.wikipedia.org/wiki/Hyperspace_(book))
+* Favourite artist: [Zdzisław Beksiński](https://en.wikipedia.org/wiki/Zdzis%C5%82aw_Beksi%C5%84ski), [Francisco Goya](https://en.wikipedia.org/wiki/Francisco_Goya) and [Stanisław Szukalski](https://en.wikipedia.org/wiki/Stanis%C5%82aw_Szukalski), amongst others
+* Favourite thing to do at the moment: Evening cycles
+
