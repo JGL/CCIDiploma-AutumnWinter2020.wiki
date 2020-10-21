@@ -323,3 +323,15 @@ Kajal Mistry aka [Dynamic Worlock – via the Wu-Tang name generator](https://ww
 * Favourite book : I’d rather watch the film hehee ;)
 * Favourite artists (at the moment) : [Evan M Cohen](http://www.evanmcohen.com/), [Marc Majewski](https://www.marc-majewski.com/), [Sarah Hingley](https://www.instagram.com/sazzsquatch/?hl=en) !
 * Favourite thing to do at the moment : sewing :)))
+
+Franki Callard aka [X-cessive Menace - Via the Wu-Tang name generator](https://www.mess.be/inickgenwuname.php)
+* Likes to be addressed as : Franki/she/her
+* I’m feeling productive today
+* Studying : Media Communications at LCC
+* Likes : food, reading and nice rugs
+* Dislikes : Our Government
+* Favourite song (at the moment) : [Olbass All Bass](https://www.youtube.com/watch?v=ftRxAe80DnI)
+* Favourite musicians : Croation Amor, Laurel Halo, Oli XL, M Huncho, Varg
+* Favourite book : [Diary of an Oxygen Thief](https://en.wikipedia.org/wiki/Diary_of_an_Oxygen_Thief)
+* Favourite artists (at the moment) : [Horatiu Sava](https://horatiusava.com/?lang=en), [Hayahisa Tomiyasu](http://www.tomiyasuhayahisa.com/ttp/), [Yuichiro Tamaki](https://yuichirotamaki.com)
+* Favourite thing to do at the moment : Buy stuff I don't need
