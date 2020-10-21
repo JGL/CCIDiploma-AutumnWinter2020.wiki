@@ -77,7 +77,7 @@ Alex Goodall aka [pêche interdite](https://pecheinterdite.wordpress.com) aka [F
 * Likes: track cycling, suculent plants, photography, practicing keytar, anything analouge 
 * Dislikes: overuse of emojis
 * Favourite song (at the moment): [Only tomorow - MBV](https://youtu.be/FAWl6YeCN_w?t=305)
-* Favourite musicians: MBV 
+* Favourite musicians: MBV, New Order, Slowdive, Public Service Broadcasting, The Cult, Tangerine Dream. 
 * Favourite writer: Douglas Adams
 * Favourite book (at the moment): Ready Player One, (not to be that guy but the book is literally nothing like the movie.)
 * Favourite artist(at the moment: [Thomas Ruff](https://fineartmultiple.com/blog/thomas-ruff-photography/)  
