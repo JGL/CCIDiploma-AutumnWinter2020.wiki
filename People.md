@@ -236,7 +236,7 @@ Farjana Choudhury aka Fudge [Annoyin� OverlorD - via the Wu-Tang name generato
 * Favourite thing to do at the moment: Learn bb learn. Its nice to have structure ya know. Working on projects etc. 
 
 
-Linda Cebecauerova aka Linda Cebe [Insane Conqueror - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+Linda Cebecauerova aka Linda Cebe aka [Insane Conqueror - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 * Likes to be addressed as: Linda/She/Her
 * I'm feeling sleepy today
 * Likes: calmness, hot chocolate, street dance, reading fiction, sending postcards
