@@ -228,7 +228,7 @@ Farjana Choudhury aka Fudge [Annoyin� OverlorD - via the Wu-Tang name generato
 * I'm feeling excited about the diploma!
 * Likes: reading, painting, collaboration, philosophy, performance, community.
 * Dislikes: inconsiderate people, intolerence, performativity. 
-* Favourite song (at the moment): Hustle by Sundara Karma 
+* Favourite song (at the moment): [Indigo Puff by Sundara Karma](https://www.youtube.com/watch?v=lFtmuxAimBQ&ab_channel=SundaraKarma-Topic)
 * Favourite musicians: The Ninth Wave, Sundara Karma, Bowie, Boy Harsher, Tori Amos, Patrick Wolf, Tears for fears, many others. 
 * Favourite writer: Quentin Crisp. 
 * Favourite book (at the moment): Brave new world by Aldous Huxley. 
