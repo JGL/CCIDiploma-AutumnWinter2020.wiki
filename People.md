@@ -342,7 +342,7 @@ Tom Dear aka [Zexy Criminal - via the Wu-Tang name generator](https://www.mess.b
 * I'm feeling awake today
 * Likes: sleep.. and lots of it. Oh and cats
 * Dislikes: the gym, home D.I.Y, when the dog tries to run whilst he’s on the lead.
-* Favourite song: (at the moment): [Mango by Sevana](https://www.youtube.com/watch?v=x-yeBrtOeek)
+* Favourite song (at the moment): [Mango by Sevana](https://www.youtube.com/watch?v=x-yeBrtOeek)
 * Favourite musicians: don’t have any, just go by songs
 * Favourite writer: [Vidyamala Burch](https://en.wikipedia.org/wiki/Vidyamala_Burch)
 * Favourite book (at the moment): Wherever You Go, There You Are by Jon Kabat-Zinn
