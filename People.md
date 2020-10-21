@@ -345,6 +345,6 @@ Tom Dear aka [Zexy Criminal - via the Wu-Tang name generator](https://www.mess.b
 * Favourite song (at the moment): [Mango by Sevana](https://www.youtube.com/watch?v=x-yeBrtOeek)
 * Favourite musicians: don’t have any, just go by songs
 * Favourite writer: [Vidyamala Burch](https://en.wikipedia.org/wiki/Vidyamala_Burch)
-* Favourite book (at the moment): Wherever You Go, There You Are by Jon Kabat-Zinn
+* Favourite book (at the moment): Wherever You Go, There You Are by [Jon Kabat-Zinn](https://en.wikipedia.org/wiki/Jon_Kabat-Zinn)
 * Favourite artist: [Dave Davey](http://www.davedavey.co.uk/) or [Andrea Turvey](http://www.andreaturveyillustration.com/)
 * Favourite thing to do at the moment: read or watch reviews for items I want but don’t need or can’t afford
