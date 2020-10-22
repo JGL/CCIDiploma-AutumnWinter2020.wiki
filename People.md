@@ -135,6 +135,7 @@ Anna Ketre aka [Thunderous Demon - via the Wu-Tang name generator](https://www.m
 
 [Imogen Fox](https://foxhotline.co.uk) aka **X-pert Dominator** [via the Wu-Tang name generator](https://www.mess.be/inickgenwuname.php)
 * Likes to be addressed as: Imo/she/her ♡
+* Studying: Graphic Communication Design at CSM
 * I'm feeling sonder today ㋡
 * Likes: beauty + skincare, fashion, music, cars, flowers, learning new things, cats, anime ✧
 * Dislikes: coriander, worms, mukbang ☠ 
