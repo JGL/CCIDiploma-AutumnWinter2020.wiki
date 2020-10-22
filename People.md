@@ -118,7 +118,7 @@ Anna Ketre aka [Thunderous Demon - via the Wu-Tang name generator](https://www.m
 * Favourite writer: Samuel Beckett
 * Favourite book (at the moment): [Gödel, Escher, Bach: An Eternal Golden Braid by D. Hofstadter](https://www.amazon.co.uk/Godel-Escher-Bach-Eternal-anniversary/dp/0140289208)
 * Favourite artist: [Polly Nor](https://pollynor.com)
-* Favourite thing to do at the moment: going on walks and hikes in and out of London!
+* Favourite thing to do at the moment: going on walks and hikes in and out of London, looking at stuff I will never buy online!
 
 [Karoline Winzer](https://karolinewinzer.com/) aka [Irate Ambassador- via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 * Likes to be addressed as: Karoline or Karo, she/her
@@ -410,4 +410,4 @@ Martynas Niktienka aka [Lucky specialist ](https://www.mess.be/inickgenwuname.ph
 * Favourite writer: Fyodor Dostoevsky
 * Favourite book (reading at the moment): [Women's Liberation and the African Freedom Struggle by Thomas Sankara](https://www.amazon.co.uk/Womens-Liberation-African-Freedom-Struggle/dp/0873489888)
 * Favourite artist: [Nam June Paik](https://www.tate.org.uk/art/artists/nam-june-paik-6380)
-* Favourite thing to do at the moment: learning how to sew! :)
+* Favourite thing to do at the moment: learning how to sew, bidding on Ebay auctions. :)
