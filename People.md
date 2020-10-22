@@ -412,7 +412,7 @@ Martynas Niktienka aka [Lucky specialist ](https://www.mess.be/inickgenwuname.ph
 * Favourite artist: [Nam June Paik](https://www.tate.org.uk/art/artists/nam-june-paik-6380)
 * Favourite thing to do at the moment: learning how to sew, bidding on Ebay auctions. :)
 
-[Zhou Fang] aka [Irate Observer - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+Zhou Fang aka [Irate Observer - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 * Likes to be addressed as: Zhou/Nora/she/her
 * I'm feeling nervous today
 * Studying: Three-Dimensional Design
