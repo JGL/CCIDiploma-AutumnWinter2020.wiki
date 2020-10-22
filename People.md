@@ -415,16 +415,16 @@ Martynas Niktienka aka [Lucky specialist ](https://www.mess.be/inickgenwuname.ph
 Honor Crane aka [MightyGenius - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino]
 https://www.mess.be/inickgenwuname.php
 * Likes to be addressed as: Honor/She/Her
-* I'm feeling tired today
+* I'm feeling alive today
 * Studying: Fine Art
 * Likes: a good time and coriander 
 * Dislikes: Priti Patel 
 * Favourite song (at the moment): https://soundcloud.com/discover/sets/personalized-tracks::honorcicely:881143558
-* Favourite musicians: 
+* Favourite musicians: Kate bush and Madonna 
 * Favourite writer: Yaan Martel
 * Favourite book (at the moment): 'The Beekeeper Of Aleppo' Christy Lefteri
 * Favourite artist: Naum Gabo, Toyin Ojih Odulto 
-* Favourite thing to do at the moment: paint 
+* Favourite thing to do at the moment: staying caffeinated 
 
 [Livia Harper]  aka Liv aka [Lazy-assed Menace - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 * Likes to be addressed as: Liv/she/her
