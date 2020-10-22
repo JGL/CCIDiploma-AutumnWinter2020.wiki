@@ -426,3 +426,15 @@ https://www.mess.be/inickgenwuname.php
 * Favourite artist: Naum Gabo, Toyin Ojih Odulto 
 * Favourite thing to do at the moment: paint 
 
+[Livia Harper]  aka Liv aka [Lazy-assed Menace - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+* Likes to be addressed as: Liv/she/her
+* I'm feeling tired today
+* Likes: knitting/crocheting, pre-lockdown world
+* Dislikes: sandwiches, milk, queuing, mornings
+* Favourite song (at the moment): [Shake it off - Mariah Carey](https://www.youtube.com/watch?v=jZVdDl_asYY)
+* Favourite musicians: Scissor Sisters 
+* Favourite writer: [Nora Ephron](https://en.wikipedia.org/wiki/Nora_Ephron)
+* Favourite book (at the moment): [Women Don't owe you pretty by Florence Given](https://www.waterstones.com/book/women-dont-owe-you-pretty/florence-given/9781788402118)
+* Favourite artist: [Thomas Hirschhorn](https://www.tate.org.uk/art/artists/thomas-hirschhorn-6254) 
+* Favourite thing to do at the moment: Trying to understand coding!!
+
