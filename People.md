@@ -361,3 +361,16 @@ Tom Hagan aka [Smilin� Killah – via the Wu-Tang name generator](https://www.
 * Favourite writer(s): [Jerry Seinfeld & Larry David ;)](https://en.wikipedia.org/wiki/Seinfeld)
 * Favourite artist: Mark Rothko, Franz Kline, Edward Hopper
 * Favourite thing to do at the moment: Building a guitar. I'm obsessed.
+
+Ella Richardson aka [X-pert Criminal - via the Wu-Tang name generator](https://www.mess.be/inickgenwuname.php).
+* Likes to be addressed as: Ella/she/her
+* Studying Graphic Design at Camberwell
+* I'm feeling confused ? today 
+* Likes: Red Bull, dogs, working out, horror/thriller films & nooks, Nintendo switch, candles
+* Dislikes: Renting in London, rude people, food in the sink, drying my hair
+* Favourite song (at the moment): Savage Mode II album 
+* Favourite musicians: It varies but Frank Ocean, 21 Savage, Pop Smoke, Lil Peep, Octavian, A$AP Rocky
+* Favourite writer: I collect trashy YA horror books from the 80's/90's (Particularly Point Horror) 
+* Favourite book (at the moment): The very trashy Point Horror book - Trick Or Treat by Richie Tankersley Cusick
+* Favourite artist: [Do Ho Suh](https://en.wikipedia.org/wiki/Do_Ho_Suh)
+* Favourite thing to do at the moment: Learning to cook, researching for a new laptop, finding/buying PH books for my collection
