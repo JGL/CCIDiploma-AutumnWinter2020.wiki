@@ -429,6 +429,7 @@ https://www.mess.be/inickgenwuname.php
 [Livia Harper]  aka Liv aka [Lazy-assed Menace - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 * Likes to be addressed as: Liv/she/her
 * I'm feeling tired today
+* Studying: Fine Art at Chelsea
 * Likes: knitting/crocheting, pre-lockdown world
 * Dislikes: sandwiches, milk, queuing, mornings
 * Favourite song (at the moment): [Shake it off - Mariah Carey](https://www.youtube.com/watch?v=jZVdDl_asYY)
