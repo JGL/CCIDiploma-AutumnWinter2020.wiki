@@ -400,11 +400,11 @@ Martynas Niktienka aka [Lucky specialist ](https://www.mess.be/inickgenwuname.ph
 * Favourite artist: Philippe Rahm (architect),  [Neri Oxman ](https://neri.media.mit.edu/neri-oxman.html), and Julijonas Urbonas. first three that i always remember.. 
 * Favourite thing to do at the moment: walking alone in the woods.
 
-[Sara Correia](https://saracorreiadesign.wixsite.com/website) [Ruff Destroyer - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+[Sara Correia](https://saracorreiadesign.wixsite.com/website) aka [Ruff Destroyer - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 * Likes to be addressed as: Sara/she/her
 * I'm feeling frustrated today
 * Likes: motion graphics, films, spicy instant noodles
-* Dislikes: summer. 
+* Dislikes: summer and parsley. 
 * Favourite song (at the moment): [953 by Black Midi](https://open.spotify.com/track/1KFB35I79oxWR54uAewV2x)
 * Favourite musicians: Julia Jacklin, Khruangbin, Black Midi, King Gizzard & The Lizard Wizard
 * Favourite writer: Fyodor Dostoevsky
