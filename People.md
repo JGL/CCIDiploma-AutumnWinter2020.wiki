@@ -399,3 +399,15 @@ Martynas Niktienka aka [Lucky specialist ](https://www.mess.be/inickgenwuname.ph
 * Favourite book (at the moment): "from object to experience the new culture of architecture design" by Harris Francis Mallgrave and Gaston Bachelard " the poetics of space"
 * Favourite artist: Philippe Rahm (architect),  [Neri Oxman ](https://neri.media.mit.edu/neri-oxman.html), and Julijonas Urbonas. first three that i always remember.. 
 * Favourite thing to do at the moment: walking alone in the woods.
+
+[Sara Correia](https://saracorreiadesign.wixsite.com/website) [Ruff Destroyer - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+* Likes to be addressed as: Sara/she/her
+* I'm feeling frustrated today
+* Likes: motion graphics, films, spicy instant noodles
+* Dislikes: summer. 
+* Favourite song (at the moment): [953 by Black Midi](https://open.spotify.com/track/1KFB35I79oxWR54uAewV2x)
+* Favourite musicians: Julia Jacklin, Khruangbin, Black Midi, King Gizzard & The Lizard Wizard
+* Favourite writer: Fyodor Dostoevsky
+* Favourite book (reading at the moment): [Women's Liberation and the African Freedom Struggle by Thomas Sankara](https://www.amazon.co.uk/Womens-Liberation-African-Freedom-Struggle/dp/0873489888)
+* Favourite artist: [Nam June Paik](https://www.tate.org.uk/art/artists/nam-june-paik-6380)
+* Favourite thing to do at the moment: learning how to sew! :)
