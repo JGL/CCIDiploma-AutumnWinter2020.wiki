@@ -386,3 +386,16 @@ Niall Ashley aka [Big Stepper – via the Wu-Tang name generator](https://www.me
 * Currently reading: Mondialité: Or the Archipelagos of Édouard Glissant
 * Favourite artist: Marlene Dumas, Jean Michel Basquiat, Cy Twombly, Andy Warhol, Marina Abramovich
 * Favourite thing to do at the moment: Painting painting painting
+
+Martynas Niktienka aka [Lucky specialist ](https://www.mess.be/inickgenwuname.php) (???) 
+* Likes to be addressed as: Martynas 
+* Studying: Design for Branded Spaces 
+* I'm feeling blood pumping in my feets 
+* Likes: silicon and cement, i like critical design and neuroscience, architecture and spatial design, also thinking of ways spaces can be reshaped or created more collaborative WITH nature and human body/"brain" and not FOR superficial modern purposes. my favourite sense is touch but i love multi-sensory living xD  
+* Dislikes: psychedelic drugs, truffle oil, coriander, social media,
+* Favourite song (at the moment): [DakhaBrakha - Vesna](https://www.youtube.com/watch?v=T3OJVMuHwcU) also Legowelt and Gesloten Cirkel. 
+* Favourite musicians: Maybe [unwelt](https://www.youtube.com/watch?v=pMfi6paWwMM)but not sure.
+* Favourite writer: the writer that had the biggest influence on my brain would be [Ricardas Gavelis](https://www.goodreads.com/book/show/5974614-vilnius-poker) ( Lithuanian ) but atm i like to read Harry Francis Mallgrave 
+* Favourite book (at the moment): "from object to experience the new culture of architecture design" by Harris Francis Mallgrave and Gaston Bachelard " the poetics of space"
+* Favourite artist: Philippe Rahm (architect),  [Neri Oxman ](https://neri.media.mit.edu/neri-oxman.html), and Julijonas Urbonas. first three that i always remember.. 
+* Favourite thing to do at the moment: walking alone in the woods.
