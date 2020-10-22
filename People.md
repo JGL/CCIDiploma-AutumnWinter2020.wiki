@@ -412,15 +412,17 @@ Martynas Niktienka aka [Lucky specialist ](https://www.mess.be/inickgenwuname.ph
 * Favourite artist: [Nam June Paik](https://www.tate.org.uk/art/artists/nam-june-paik-6380)
 * Favourite thing to do at the moment: learning how to sew, bidding on Ebay auctions. :)
 
-Zhou Fang aka [Irate Observer - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
-* Likes to be addressed as: Zhou/Nora/she/her
-* I'm feeling nervous today
-* Studying: Three-Dimensional Design
-* Likes: try something new
-* Dislikes: carrot/ tell a lie
-* Favourite song (at the moment): [Pretty Savage by BLACKPINK](https://www.youtube.com/watch?v=gU2HqP4NxUs)
-* Favourite musicians: Depending on the mood 
-* Favourite writer: [Yu Hua](https://en.wikipedia.org/wiki/Yu_Hua)
-* Favourite book (at the moment): [To Live (1993) by Yu Hua](https://en.wikipedia.org/wiki/To_Live_(novel))
-* Favourite artist: [Olafur Eliasson](https://www.olafureliasson.net/)
-* Favourite thing to do at the moment: Dance
+Honor Crane aka [MightyGenius - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino]
+https://www.mess.be/inickgenwuname.php
+* Likes to be addressed as: Honor/She/Her
+* I'm feeling tired today
+* Studying: Fine Art
+* Likes: a good time and coriander 
+* Dislikes: Priti Patel 
+* Favourite song (at the moment): https://soundcloud.com/discover/sets/personalized-tracks::honorcicely:881143558
+* Favourite musicians: 
+* Favourite writer: Yaan Martel
+* Favourite book (at the moment): 'The Beekeeper Of Aleppo' Christy Lefteri
+* Favourite artist: Naum Gabo, Toyin Ojih Odulto 
+* Favourite thing to do at the moment: paint 
+
