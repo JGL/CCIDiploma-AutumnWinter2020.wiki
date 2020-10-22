@@ -374,3 +374,14 @@ Ella Richardson aka [X-pert Criminal - via the Wu-Tang name generator](https://w
 * Favourite book (at the moment): The very trashy Point Horror book - Trick Or Treat by Richie Tankersley Cusick
 * Favourite artist: [Do Ho Suh](https://en.wikipedia.org/wiki/Do_Ho_Suh)
 * Favourite thing to do at the moment: Learning to cook, researching for a new laptop, finding/buying PH books for my collection
+
+Niall Ashley aka [Big Stepper – via the Wu-Tang name generator](https://www.mess.be/inickgenwuname.php).
+* Studying: Graphic Communication Design at CSM
+* I'm feeling: Sleepy ++ zen
+* Likes: Painting, jerk chicken, languages
+* Dislikes: Olivesssss
+* Favourite song (as in, right now this second): Teezo Touchdown - Strong Friend (https://www.youtube.com/watch?v=gFyeFSPQa4A)
+* Favourite musicians : Goldie, Lucki, Peshay, Source Direct, Smino 
+* Currently reading: Mondialité: Or the Archipelagos of Édouard Glissant
+* Favourite artist: Marlene Dumas, Jean Michel Basquiat, Cy Twombly, Andy Warhol, Marina Abramovich
+* Favourite thing to do at the moment: Painting painting painting
