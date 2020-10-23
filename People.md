@@ -472,7 +472,7 @@ https://www.mess.be/inickgenwuname.php
 * I'm feeling snacky today
 * Studying: Illustration at Camberwell 
 * Likes: Charity shopping, chunky animals, sushi, textiles and folk art 
-* Dislikes: bananas  
+* Dislikes: [bananas](https://www.theurbanlist.com/a-list/28-things-only-people-who-hate-bananas-understand)  
 * Favourite song (at the moment): [Oh Honey by Delegation](https://www.youtube.com/watch?v=BbMzoSVKp1Q) 
 * Favourite musicians: Too many! But right now its Khruangbin 
 * Favourite book (at the moment): 'It didn't start with you' by Mark Wolynn 
