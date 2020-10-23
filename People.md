@@ -467,7 +467,7 @@ Sophie Nadel aka [Dynamic Madman - via the Wu-Tang name generator that Donald Gl
 
 
 Clara Booth aka [The Ambassador - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino]
-https://www.mess.be/inickgenwuname.php
+(https://www.mess.be/inickgenwuname.php)
 * Likes to be addressed as: Clara/She/Her
 * I'm feeling snacky today
 * Studying: Illustration at Camberwell 
