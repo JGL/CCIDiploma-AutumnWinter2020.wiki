@@ -476,5 +476,5 @@ https://www.mess.be/inickgenwuname.php
 * Favourite song (at the moment): [Oh Honey by Delegation](https://www.youtube.com/watch?v=BbMzoSVKp1Q) 
 * Favourite musicians: Too many! But right now its Khruangbin 
 * Favourite book (at the moment): 'It didn't start with you' by Mark Wolynn 
-* Favourite artist: Anni Albers, Sheila Hicks, Clementine Hunter, Grayson Perry...
+* Favourite artist: [Anni Albers](https://en.wikipedia.org/wiki/Anni_Albers), [Sheila Hicks](https://www.sheilahicks.com/), [Clementine Hunter](https://artsandculture.google.com/theme/the-inspiring-story-of-clementine-hunter/5gLiLE-PhSKCJQ?hl=en) ...
 * Favourite thing to do at the moment: Giving my hamster snacks and going on long walks whilst listening to music/podcasts 
