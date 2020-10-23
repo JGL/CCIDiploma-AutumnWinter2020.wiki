@@ -439,3 +439,15 @@ https://www.mess.be/inickgenwuname.php
 * Favourite artist: [Thomas Hirschhorn](https://www.tate.org.uk/art/artists/thomas-hirschhorn-6254) 
 * Favourite thing to do at the moment: Trying to understand coding!!
 
+Sophie Nadel aka [Dynamic Madman - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+* Likes to be addressed as: Sophie she/her
+* I'm feeling optimistic today 
+* Studying Graphic Design at Camberwell 
+* Likes: cooking, my job, pubs 
+* Dislikes: mushrooms, trouble shooting my 3D printer 
+* Favourite song (at the moment): [Redstripe Rhapsody - Lausse the Cat](https://www.youtube.com/watch?v=7MnsuUaXkjI)
+* Favourite musician : Lily Allen
+* Favourite Author: Kazuo Ishiguro (https://en.wikipedia.org/wiki/Kazuo_Ishiguro)
+* Favourite book (at the moment): [Sapiens - Yuval Noah Harari](https://www.ynharari.com/book/sapiens-2/)
+* Favourite artist: [Annie Albers](https://www.tate.org.uk/art/artists/anni-albers-3067)
+* Favourite thing to do at the minute: Try out new 3D designing and printing 
