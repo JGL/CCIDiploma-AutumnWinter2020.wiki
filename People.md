@@ -456,7 +456,7 @@ Sophie Nadel aka [Dynamic Madman - via the Wu-Tang name generator that Donald Gl
 * Likes to be addressed as: Colin/He/him
 * I'm feeling excited and nervous today
 * Studying: Drawing at Camberwell
-* Likes: Drawing(duh), science fiction, dancing, cycling, thicc udon noodles😍
+* Likes: Drawing, science fiction, dancing, cycling, thicc udon noodles😍
 * Dislikes: people cancelling plans on the day or changing the song mid tune😢
 * Favourite song (at the moment): [Mad Professor - Freedom Chant & dub power(both on the same album)](https://www.youtube.com/watch?v=vlNVHODMAOw)(https://www.youtube.com/watch?v=oc-kSObkqeE)
 * Favourite musicians: andy stott, smerz, moodymann, carroll thompson, janet kaye, david bowie, dean blunt(hype williams), azymuth, boards of canada
