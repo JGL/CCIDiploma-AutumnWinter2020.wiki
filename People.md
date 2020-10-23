@@ -451,3 +451,17 @@ Sophie Nadel aka [Dynamic Madman - via the Wu-Tang name generator that Donald Gl
 * Favourite book (at the moment): [Sapiens - Yuval Noah Harari](https://www.ynharari.com/book/sapiens-2/)
 * Favourite artist: [Annie Albers](https://www.tate.org.uk/art/artists/anni-albers-3067)
 * Favourite thing to do at the minute: Try out new 3D designing and printing 
+
+[Colin Thelermont] aka Col aka C-Dog aka [Mighty Professional - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+* Likes to be addressed as: Colin/He/him
+* I'm feeling excited and nervous today
+* Studying: Drawing at Camberwell
+* Likes: Drawing(duh), science fiction, dancing, cycling, thicc udon noodles😍
+* Dislikes: people cancelling plans on the day or changing the song mid tune😢
+* Favourite song (at the moment): [Mad Professor - Freedom Chant & dub power(both on the same album)](https://www.youtube.com/watch?v=vlNVHODMAOw)(https://www.youtube.com/watch?v=oc-kSObkqeE)
+* Favourite musicians: andy stott, smerz, moodymann, carroll thompson, janet kaye, david bowie, dean blunt(hype williams), azymuth, boards of canada
+* Favourite writer: [Arkady and Boris Strugatsky](https://en.wikipedia.org/wiki/Arkady_and_Boris_Strugatsky)
+* Favourite book (at the moment): [Hard to be a God](https://en.wikipedia.org/wiki/Hard_to_Be_a_God)
+* Favourite artist: [Nam june Paik](https://www.tate.org.uk/whats-on/tate-modern/exhibition/nam-june-paik) 
+* Favourite thing to do at the moment: listen to music (always number one)
+
