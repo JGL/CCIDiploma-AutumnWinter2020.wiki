@@ -488,5 +488,5 @@ Dan Welch " [Intellectual Wanderer](https://www.mess.be/inickgenwuname.php) " (l
 * Favourite musicians: my friends, [baths](https://www.youtube.com/watch?v=tEJIjjfNHrE), [kota hoshino](https://www.youtube.com/watch?v=WGJbuHUbw8k), rei harakami, [björk](https://www.youtube.com/watch?v=UAFriqcoPZk)
 * Currently playing: [killer7](https://www.youtube.com/watch?v=D6UY0zH_AC8&feature=youtu.be&t=202), the silver case, resonance of fate
 * Favourite writers: banana yoshimoto, james joyce
-* Favourite artists: [paul peng](https://www.paulpengdotcom.com/drawings/), [thecatamites](9http://harmonyzone.org/), [masaya chiba](shugoarts.com/en/artist/143/), [focus](https://twitter.com/qs75834), [aki sasamoto](https://www.youtube.com/watch?v=x4NDjMFh1vw)
+* Favourite artists: [paul peng](https://www.paulpengdotcom.com/drawings/), [thecatamites](http://harmonyzone.org/), [masaya chiba](shugoarts.com/en/artist/143/), [focus](https://twitter.com/qs75834), [aki sasamoto](https://www.youtube.com/watch?v=x4NDjMFh1vw)
 * Favourite thing to do at the moment: coding shaders (ha) , gamedev
