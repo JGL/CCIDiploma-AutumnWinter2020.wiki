@@ -473,7 +473,7 @@ https://www.mess.be/inickgenwuname.php
 * Studying: Illustration at Camberwell 
 * Likes: Charity shopping, chunky animals, sushi, textiles and folk art 
 * Dislikes: bananas  
-* Favourite song (at the moment): [Oh Honey by Delegation] (https://www.youtube.com/watch?v=BbMzoSVKp1Q) 
+* Favourite song (at the moment): [Oh Honey by Delegation](https://www.youtube.com/watch?v=BbMzoSVKp1Q) 
 * Favourite musicians: Too many! But right now its Khruangbin 
 * Favourite book (at the moment): 'It didn't start with you' by Mark Wolynn 
 * Favourite artist: Anni Albers, Sheila Hicks, Clementine Hunter, Grayson Perry...
