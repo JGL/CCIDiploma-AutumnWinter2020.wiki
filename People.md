@@ -465,3 +465,16 @@ Sophie Nadel aka [Dynamic Madman - via the Wu-Tang name generator that Donald Gl
 * Favourite artist: [Nam june Paik](https://www.tate.org.uk/whats-on/tate-modern/exhibition/nam-june-paik) 
 * Favourite thing to do at the moment: listen to music (always number one)
 
+
+Clara Booth aka [The Ambassador - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino]
+https://www.mess.be/inickgenwuname.php
+* Likes to be addressed as: Clara/She/Her
+* I'm feeling snacky today
+* Studying: Illustration at Camberwell 
+* Likes: Charity shopping, chunky animals, sushi, textiles and folk art 
+* Dislikes: bananas  
+* Favourite song (at the moment): Oh Honey by Delegation 
+* Favourite musicians: Too many! But right now its Khruangbin 
+* Favourite book (at the moment): 'It didn't start with you' by Mark Wolynn 
+* Favourite artist: Anni Albers, Sheila Hicks, Clementine Hunter, Grayson Perry...
+* Favourite thing to do at the moment: Giving my hamster snacks and going on long walks whilst listening to music/podcasts 
