@@ -479,14 +479,14 @@ Clara Booth aka [The Ambassador - via the Wu-Tang name generator that Donald Glo
 * Favourite thing to do at the moment: Giving my hamster snacks and going on long walks whilst listening to music/podcasts 
 
 Dan Welch [Intellectual Wanderer](https://www.mess.be/inickgenwuname.php)
-Likes to be addressed as: dan he/him
-im feeling hhhhhhhhhjhjhjjj..hjjhjhhhhh
-Studying: fine art @ csm
-Likes: dogboys, dragonboys, lizardboys
-Dislikes: listlessness
-Favourite songs (at the moment): [icetail-watchman](https://www.youtube.com/watch?v=fYux_3yjg1w), [wasuremono-rei harakami](https://www.youtube.com/watch?v=pGsbHG9b-aU), [ᐛᢰXᒣ ᐂ Mᒷᢳᐉ-qebrus](https://www.youtube.com/watch?v=elr45kUgXE8)
-Favourite musicians: my friends, [baths](https://www.youtube.com/watch?v=tEJIjjfNHrE), [kota hoshino](https://www.youtube.com/watch?v=WGJbuHUbw8k), rei harakami, [björk](https://www.youtube.com/watch?v=UAFriqcoPZk)
-Currently playing: [killer7](https://www.youtube.com/watch?v=D6UY0zH_AC8&feature=youtu.be&t=202), the silver case, resonance of fate
-Favourite writers: banana yoshimoto, james joyce
-Favourite artists: [paul peng](https://www.paulpengdotcom.com/drawings/), [thecatamites]9http://harmonyzone.org/), [masaya chiba](shugoarts.com/en/artist/143/), [focus](https://twitter.com/qs75834), [aki sasamoto](https://www.youtube.com/watch?v=x4NDjMFh1vw)
-Favourite thing to do at the moment: coding shaders (ha) , gamedev
+* Likes to be addressed as: dan he/him
+* im feeling hhhhhhhhhjhjhjjj..hjjhjhhhhh
+* Studying: fine art @ csm
+* Likes: dogboys, dragonboys, lizardboys
+* Dislikes: listlessness
+* Favourite songs (at the moment): [icetail-watchman](https://www.youtube.com/watch?v=fYux_3yjg1w), [wasuremono-rei harakami](https://www.youtube.com/watch?v=pGsbHG9b-aU), [ᐛᢰXᒣ ᐂ Mᒷᢳᐉ-qebrus](https://www.youtube.com/watch?v=elr45kUgXE8)
+* Favourite musicians: my friends, [baths](https://www.youtube.com/watch?v=tEJIjjfNHrE), [kota hoshino](https://www.youtube.com/watch?v=WGJbuHUbw8k), rei harakami, [björk](https://www.youtube.com/watch?v=UAFriqcoPZk)
+* Currently playing: [killer7](https://www.youtube.com/watch?v=D6UY0zH_AC8&feature=youtu.be&t=202), the silver case, resonance of fate
+* Favourite writers: banana yoshimoto, james joyce
+* Favourite artists: [paul peng](https://www.paulpengdotcom.com/drawings/), [thecatamites]9http://harmonyzone.org/), [masaya chiba](shugoarts.com/en/artist/143/), [focus](https://twitter.com/qs75834), [aki sasamoto](https://www.youtube.com/watch?v=x4NDjMFh1vw)
+* Favourite thing to do at the moment: coding shaders (ha) , gamedev
