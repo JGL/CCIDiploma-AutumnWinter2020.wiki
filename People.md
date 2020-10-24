@@ -490,3 +490,16 @@ Dan Welch " [Intellectual Wanderer](https://www.mess.be/inickgenwuname.php) " (l
 * Favourite writers: banana yoshimoto, james joyce
 * Favourite artists: [paul peng](https://www.paulpengdotcom.com/drawings/), [thecatamites](http://harmonyzone.org/), [masaya chiba](https://taguchiartcollection.jp/en/artists/masaya-chiba/), [focus](https://twitter.com/qs75834), [aki sasamoto](https://www.youtube.com/watch?v=x4NDjMFh1vw)
 * Favourite thing to do at the moment: coding shaders (ha) , gamedev
+
+Anya Cato aka [Phantom Specialist - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+* Likes to be addressed as: Anya/she/her
+* I'm feeling happy, but my face looks mad
+* Studying: Textile Design @ Chelsea
+* Likes: aliens, cooking, theology
+* Dislikes: mean people, eels
+* Favourite song (at the moment): Gold Leaf - A.G. Cook
+* Favourite musicians: Sinead O'Connor
+* Favourite writer: Yevgeny Zamyatin
+* Favourite book (at the moment): Cosmic Communist Constructions Photographed - Frederic Chaubin
+* Favourite Artist: Leonora Carrington
+* Favourite thing to do at the moment: trail running & spotting symbols everywhere
