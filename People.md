@@ -503,3 +503,18 @@ Anya Cato aka [Phantom Specialist - via the Wu-Tang name generator that Donald G
 * Favourite book (at the moment): Cosmic Communist Constructions Photographed - Frederic Chaubin
 * Favourite Artist: Leonora Carrington
 * Favourite thing to do at the moment: trail running & spotting symbols everywhere
+
+
+Constance Leterre aka whateveruwannathinkrn - see (°°°°°° https://cargofr.com °°°°°°°)
+
+*Likes to be addressed as: Constance/she/her
+*I'm feeling /°W°/ today
+*Studying: Fine Arts @csm 
+*Likes: pub, food market, social contact TT^TT
+*Dislikes: smelly stuff
+*Favourite song (at the moment): Love's refrain by Jefre Cantu-Ledesma
+*Favourite musicians: Iron Maiden 
+*Favourite writer: Franco alias "Bifo" Berardi
+*Favourite book (at the moment): Breathing
+*Favourite artist: Pipilotti Rist / Cao Fei / Hito Steyerln 
+*Favourite thing to do at the moment: gaming 
