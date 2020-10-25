@@ -529,3 +529,16 @@ Abi Sansome aka Mnstrmkr aka [Kangeroo99](https://www.instagram.com/kangeroo99/)
 * Favourite film's (at the moment): [Inception](https://www.imdb.com/title/tt1375666/?ref_=nv_sr_srsg_0), [Mad Max](https://www.imdb.com/title/tt1392190/?ref_=nv_sr_srsg_0), [Rogue One](https://www.imdb.com/title/tt3748528/), [Monsters, Inc.](https://www.imdb.com/title/tt0198781/?ref_=nv_sr_srsg_5)
 * Favourite artist:  [Rick Baker](https://www.instagram.com/therickbaker/?hl=en)
 * Favourite thing to do (at the moment): Sewing - I've been making face masks and clothes over summer - [DM me to buy one!](https://www.instagram.com/kangeroo99/) v v comfy and only £3 *smirky emoji*
+
+Grace Anderson aka [Mink Dark - via the Wu-Tang name generator](https://wutangclan.net/name-generator/).
+* Likes to be addressed as: _Grace_/she/her
+* Studying Graphic Communication Design at Central Saint Martins
+* I'm feeling sleepy but content today 
+* Likes: Baileys, live music (especially jazz), the coast + outdoors, board/card games, pub and roast dinners
+* Dislikes: Tuna + rude people 
+* Favourite song (_atm_): could heaven ever be like this - Idris Muhammad 
+* Favourite musicians: Mr.Jukes, Amy Winehouse, Still Woozy, Nubian Twist, Anderson Paak, Mac Miller, Rejjie Snow
+* Favourite writer: ?
+* Favourite book: v dyslexic so struggle reading for pleasure but suggestions are always welcome :) currently reading Women Don’t Owe You Pretty 
+* Favourite artist (_atm_): Sophie Tea
+* Favourite thing to do at the moment: Going on walks to get (my free Pret) coffee 
