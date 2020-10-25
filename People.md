@@ -536,7 +536,7 @@ Grace Anderson aka [Mink Dark - via the Wu-Tang name generator](https://wutangcl
 * I'm feeling sleepy but content today 
 * Likes: Baileys, live music (especially jazz), the coast + outdoors, board/card games, pub and roast dinners
 * Dislikes: Tuna + rude people 
-* Favourite song (_atm_): could heaven ever be like this - Idris Muhammad 
+* Favourite song (_atm_): Could Heaven Ever Be Like This - Idris Muhammad 
 * Favourite musicians: Mr.Jukes, Amy Winehouse, Still Woozy, Nubian Twist, Anderson Paak, Mac Miller, Rejjie Snow
 * Favourite writer: ?
 * Favourite book: v dyslexic so struggle reading for pleasure but suggestions are always welcome :) currently reading Women Don’t Owe You Pretty 
