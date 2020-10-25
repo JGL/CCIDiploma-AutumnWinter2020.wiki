@@ -518,3 +518,14 @@ Constance Leterre aka whateveruwannathinkrn - see (°°°°°° https://cargofr.
 * Favourite book (at the moment): Breathing
 * Favourite artist: Pipilotti Rist / Cao Fei / Hito Steyerln 
 * Favourite thing to do at the moment: outdoor coffee  
+
+Abi Sansome aka Mnstrmkr aka [Kangeroo99](https://www.instagram.com/kangeroo99/) aka [Findingtheartistinside](https://www.instagram.com/findingtheartistinside/) aka [Lucky Samurai - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+* Likes to be addressed as: Abi/She/her
+* I'm feeling hyped today
+* Likes: Food, Sleep, Special effects Makeup, Theatre, Cycling, Hair, Hugs, emoji's
+* Dislikes: Banana's, Scary movies 
+* Favourite song (at the moment): [RAIN, Ben Platt](https://open.spotify.com/track/5FieiCIIiHA3Njs2Vy9j8J)
+* Favourite musicians: [Frank Turner](https://open.spotify.com/artist/27M9shmwhIjRo7WntpT9Rp), [Pvris](https://open.spotify.com/artist/6oFs3qk4VepIVFdoD4jmsy), [1975](https://open.spotify.com/artist/3mIj9lX2MWuHmhNCA7LSCW)
+* Favourite film's (at the moment): [Inception](https://www.imdb.com/title/tt1375666/?ref_=nv_sr_srsg_0), [Mad Max](https://www.imdb.com/title/tt1392190/?ref_=nv_sr_srsg_0), [Rogue One](https://www.imdb.com/title/tt3748528/), [Monsters, Inc.](https://www.imdb.com/title/tt0198781/?ref_=nv_sr_srsg_5)
+* Favourite artist:  [Rick Baker](https://www.instagram.com/therickbaker/?hl=en)
+* Favourite thing to do (at the moment): Sewing - I've been making face masks and clothes over summer - [DM me to buy one!](https://www.instagram.com/kangeroo99/) v v comfy and only £3 *smirky emoji*
