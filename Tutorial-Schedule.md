@@ -4,22 +4,6 @@ Tutorials take place every Tuesday in two sessions:
 
 Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https://ual-cci.slack.com) and will be 20 minutes long. Please find a detailed schedule below:
 
-## Week 1 - Tuesday 20th October 2020 (week 43 of 53)
-
-1. 1000-1020: Flo Ballamy
-2. 1030-1050: Molly Bee
-3. 1100-1120: Clara Booth
-4. 1130-1150: Franki Callard
-5. 1200-1220: Farjana Choudhury
-6. 1230-1250: Danielle Daley
-7. 1400-1420: Molly Ellison
-8. 1430-1450: TBC
-9. 1500-1520: Tom Hagan
-10. 1530-1550: Livia Harper
-11. 1600-1620: Alliyah Jackson
-12. 1630-1650: Ben Jones
-13. 1700-1720: Imogen Fox
-
 ## Week 2 - Tuesday 27th October 2020 (week 44 of 53)
 
 1. 1000-1020: Constance Leterre
@@ -201,3 +185,21 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 12. 1630-1650: TBC
 
 Further tutorial sessions are TBC.
+
+Completed sessions:
+
+## Week 1 - Tuesday 20th October 2020 (week 43 of 53)
+
+1. 1000-1020: Flo Ballamy
+2. 1030-1050: Molly Bee
+3. 1100-1120: Clara Booth
+4. 1130-1150: Franki Callard
+5. 1200-1220: Farjana Choudhury
+6. 1230-1250: Danielle Daley
+7. 1400-1420: Molly Ellison
+8. 1430-1450: TBC
+9. 1500-1520: Tom Hagan
+10. 1530-1550: Livia Harper
+11. 1600-1620: Alliyah Jackson
+12. 1630-1650: Ben Jones
+13. 1700-1720: Imogen Fox
