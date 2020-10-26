@@ -16,7 +16,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 8. 1430-1450: Will Vine
 9. 1500-1520: Dan Welch
 10. 1530-1550: Yasmin Ali Ahmed
-11. 1600-1620: Jorge Alosno Baldo
+11. 1600-1620: Jade Alosno Baldo
 12. 1630-1650: Niall Ashley
 
 ## Week 3 - Tuesday 3rd November 2020 (week 45 of 53)
