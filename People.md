@@ -568,3 +568,16 @@ Grace Anderson aka [Mink Dark - via the Wu-Tang name generator](https://wutangcl
 * Favourite book (at the moment): 'The Brain That Changes Itself' by Norman Doidge 
 * Favourite artist: Maruti_bitamin
 * Favourite thing to do at the moment: Go with the flow
+
+Zhou Fang aka [Irate Observer - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+* Likes to be addressed as: Zhou/Nora/she/her
+* I'm feeling nervous today
+* Studying: Three-Dimensional Design at Camberwell 
+* Likes: try something new
+* Dislikes: carrot
+* Favourite song (at the moment): [Pretty Savage by BLACKPINK](https://www.youtube.com/watch?v=xi0kg1PWwJI)
+* Favourite musicians: Depends on the mood  
+* Favourite writer: [Yu Hua](https://en.wikipedia.org/wiki/Yu_Hua)
+* Favourite book (at the moment): [To Live by Yu Hua](https://en.wikipedia.org/wiki/To_Live_(novel))
+* Favourite artist: [Olafur Eliasson](https://www.olafureliasson.net/)  
+* Favourite thing to do at the moment: Dance
