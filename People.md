@@ -542,3 +542,16 @@ Grace Anderson aka [Mink Dark - via the Wu-Tang name generator](https://wutangcl
 * Favourite book: v dyslexic so struggle reading for pleasure but suggestions are always welcome :) currently reading Women Don’t Owe You Pretty 
 * Favourite artist (_atm_): Sophie Tea
 * Favourite thing to do at the moment: Going on walks to get (my free Pret) coffee 
+
+[Mara Anisia Cosleacara] aka [Misunderstood Observer - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+* Likes to be addressed as: Mara
+* Studying: Painting @ Camberwell
+* I'm feeling excited to learn more about creative computing
+* Likes: minimalism, the wabi sabi philosophy, art galleries, travelling and pumpkin spice lattes
+* Dislikes: rom-coms and people that stare on public transport
+* Favourite song (at the moment): [White Room by Cream]
+* Favourite musicians: Blue Oyster Cult
+* Favourite writer: [Eric Maria Remarque]
+* Favourite book (at the moment): [My Brilliant Friend by Elena Ferrante]
+* Favourite artist: [Agnes Martin], [Dora Maurer], [Alberto Burri] and [Bosco Sodi]  
+* Favourite thing to do at the moment: Cooking lessons with my mother 
