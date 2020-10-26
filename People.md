@@ -556,13 +556,13 @@ Grace Anderson aka [Mink Dark - via the Wu-Tang name generator](https://wutangcl
 * Favourite artist: [Agnes Martin], [Dora Maurer], [Alberto Burri] and [Bosco Sodi]  
 * Favourite thing to do at the moment: Cooking lessons with my mother 
 
-[Giulia Leoni] aka [Foolish Demon - via the Wu-Tang name generator](https://www.mess.be/inickgenwuname.php).
+[Giulia Leoni] aka [Foolish Demon - via the [Wu-Tang name generator](https://www.mess.be/inickgenwuname.php)](https://www.mess.be/inickgenwuname.php).
 * Likes to be addressed as: Giulia/She/Her
 * I'm feeling chilllll today
 * Studying: Graphic and Media Design at LCC
 * Likes: Noodles, puzzles, hooping, climbing, things that make me laugh till I cry
 * Dislikes: Small round foods like beans or peas >:(
-* Favourite song (at the moment): DARKIE STILL CANNOT RAP - Lil Darkie [https://open.spotify.com/track/2ITg4YCRsPuP3Nc0eUX2Bn?si=18hjTGLfToWvmwkyeNDYYg]
+* Favourite song (at the moment): [DARKIE STILL CANNOT RAP](https://open.spotify.com/track/2ITg4YCRsPuP3Nc0eUX2Bn?si=18hjTGLfToWvmwkyeNDYYg) [https://open.spotify.com/track/2ITg4YCRsPuP3Nc0eUX2Bn?si=18hjTGLfToWvmwkyeNDYYg]
 * Favourite musicians: Hard to say because i'm more of a song person than a musician person
 * Favourite writer: Don't have one :(
 * Favourite book (at the moment): 'The Brain That Changes Itself' by Norman Doidge 
