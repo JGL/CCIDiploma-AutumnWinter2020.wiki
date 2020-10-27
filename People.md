@@ -581,3 +581,14 @@ Zhou Fang aka [Irate Observer - via the Wu-Tang name generator that Donald Glove
 * Favourite book (at the moment): [To Live by Yu Hua](https://en.wikipedia.org/wiki/To_Live_(novel))
 * Favourite artist: [Olafur Eliasson](https://www.olafureliasson.net/)  
 * Favourite thing to do at the moment: Dance
+
+Will Vine aka [unlucky swami - via the Wu-Tang name generator](https://www.mess.be/inickgenwuname.php).
+* Likes to be addressed as: Will
+* I'm feeling good today
+* Likes: Going for walks, dancing, living presently
+* Dislikes: Eggs, tories (unless they're combined)
+* Favourite song (atm): Station to Station by David Bowie
+* Favourite musicians: Alex G, New Order, Indochine, Stereolab (to name a few)
+* Currently reading: Prelude to Foundation by Isaac Asimov
+* Favourite artists: Estefania Loret de Mola, Denis Sarazhin, Harry Wyld
+* Favourite thing to do at the moment: Play piano
