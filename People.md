@@ -592,3 +592,15 @@ Will Vine aka [unlucky swami - via the Wu-Tang name generator](https://www.mess.
 * Currently reading: Prelude to Foundation by Isaac Asimov
 * Favourite artists: Estefania Loret de Mola, Denis Sarazhin, Harry Wyld
 * Favourite thing to do at the moment: Play piano
+
+Yasmin Ali Ahmed aka [Lazy-assed Lover - via the Wu-Tang name generator](https://www.mess.be/inickgenwuname.php).
+* Likes to be addressed as: Yasmin
+* I'm feeling alright
+* Studying: Graphic Design @ Camberwell
+* Likes: falafel, discovering new stuff
+* Dislikes: lower back pain
+* Favourite song (atm): am I wrong, Anderson Paak 
+* Favourite musicians: kokoko, sampha
+* Currently reading: 12 rules for life, j. Peterson; letters to a young poet, r.m.rilke
+* Favourite artists: [KOKOKO](https://youtu.be/9-v-Oqre96Y)
+* Favourite thing to do at the moment: dancing
