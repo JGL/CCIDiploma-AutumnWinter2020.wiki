@@ -513,10 +513,10 @@ Constance Leterre aka whateveruwannathinkrn - see (°°°°°° https://cargofr.
 * Likes: pub, food market, social contact TT^TT
 * Dislikes: smelly stuff
 * Favourite song (at the moment): Love's refrain by Jefre Cantu-Ledesma
-* Favourite musicians: Iron Maiden 
-* Favourite writer: Franco alias "Bifo" Berardi
+* Favourite musicians: ------- 
+* Favourite writer: -------
 * Favourite book (at the moment): Breathing
-* Favourite artist: Pipilotti Rist / Cao Fei / Hito Steyerln 
+* Favourite artist: /////Cao Fei////
 * Favourite thing to do at the moment: outdoor coffee  
 
 Abi Sansome aka Mnstrmkr aka [Kangeroo99](https://www.instagram.com/kangeroo99/) aka [Findingtheartistinside](https://www.instagram.com/findingtheartistinside/) aka [Lucky Samurai - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
