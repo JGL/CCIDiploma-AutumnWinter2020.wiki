@@ -602,5 +602,5 @@ Yasmin Ali Ahmed aka [Lazy-assed Lover - via the Wu-Tang name generator](https:/
 * Favourite song (atm): am I wrong, Anderson Paak 
 * Favourite musicians: [KOKOKO](https://youtu.be/9-v-Oqre96Y), [sampha](https://youtu.be/kyei9tuS_M8), [toto la momposina](https://youtu.be/3wN5YcDTx0Y)
 * Currently reading: 12 rules for life, j. Peterson; letters to a young poet, r.m.rilke
-* Favourite artists: [Kawandeep Virdee](http://whichlight.com), (basquiat)[https://www.barbican.org.uk/whats-on/2017/event/basquiat-boom-for-real] (Caspar)[https://en.wikipedia.org/wiki/Caspar_David_Friedrich]
+* Favourite artists: [Kawandeep Virdee](http://whichlight.com), [basquiat](https://www.barbican.org.uk/whats-on/2017/event/basquiat-boom-for-real) [Caspar](https://en.wikipedia.org/wiki/Caspar_David_Friedrich)
 * Favourite thing to do at the moment: dancing
