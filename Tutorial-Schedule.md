@@ -4,35 +4,20 @@ Tutorials take place every Tuesday in two sessions:
 
 Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https://ual-cci.slack.com) and will be 20 minutes long. Please find a detailed schedule below:
 
-## Week 2 - Tuesday 27th October 2020 (week 44 of 53)
-
-1. 0900-0920: Constance Leterre
-2. 0930-0950: Guilia Leoni Monteiro
-3. 1100-1120: Karl Murphy
-4. 1130-1150: Madison Neate
-5. 1200-1220: Misha Notley
-6. 1230-1250: Ella Richardson
-7. 1400-1420: Colin Thelermont
-8. 1430-1450: Will Vine
-9. 1500-1520: Dan Welch
-10. 1530-1550: Yasmin Ali Ahmed
-11. 1600-1620: Jade Alosno Baldo
-12. 1630-1650: Niall Ashley
-
 ## Week 3 - Tuesday 3rd November 2020 (week 45 of 53)
 
-1. 1000-1020: TBC
-2. 1030-1050: TBC
-3. 1100-1120: TBC
-4. 1130-1150: TBC
-5. 1200-1220: TBC
-6. 1230-1250: TBC
-7. 1400-1420: TBC
-8. 1430-1450: TBC
-9. 1500-1520: TBC
-10. 1530-1550: TBC
-11. 1600-1620: TBC
-12. 1630-1650: TBC
+1. 1000-1020: Ahsarifa Clayton
+2. 1030-1050: Honor Crane
+3. 1100-1120: Tabitha-Jain Edensor
+4. 1130-1150: Kuba Glowniak
+5. 1200-1220: Antony Gotto
+6. 1230-1250: Livia Harper
+7. 1400-1420: Anna Ketre
+8. 1430-1450: Kajal Mistry
+9. 1500-1520: Lewis Murray
+10. 1530-1550: Ella Nelson
+11. 1600-1620: Georgina Pratt
+12. 1630-1650: Jade Pughe
 
 ## Week 4 - Tuesday 10th November 2020 (week 46 of 53)
 
@@ -203,3 +188,18 @@ Completed sessions:
 11. 1600-1620: Alliyah Jackson
 12. 1630-1650: Ben Jones
 13. 1700-1720: Imogen Fox
+
+## Week 2 - Tuesday 27th October 2020 (week 44 of 53)
+
+1. 0900-0920: Constance Leterre
+2. 0930-0950: Guilia Leoni Monteiro
+3. 1100-1120: Karl Murphy
+4. 1130-1150: Madison Neate
+5. 1200-1220: Misha Notley
+6. 1230-1250: Ella Richardson
+7. 1400-1420: Colin Thelermont
+8. 1430-1450: Will Vine
+9. 1500-1520: Dan Welch
+10. 1530-1550: Yasmin Ali Ahmed
+11. 1600-1620: Jade Alosno Baldo
+12. 1630-1650: Niall Ashley
