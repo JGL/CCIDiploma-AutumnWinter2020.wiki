@@ -6,7 +6,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 
 ## Week 3 - Tuesday 3rd November 2020 (week 45 of 53)
 
-1. 1000-1020: Ahsarifa Clayton
+1. 1000-1020: Asharifa Clayton
 2. 1030-1050: Honor Crane
 3. 1100-1120: Tabitha-Jain Edensor
 4. 1130-1150: Kuba Glowniak
