@@ -12,7 +12,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 4. 1130-1150: Kuba Glowniak
 5. 1200-1220: Antony Gotto
 6. 1230-1250: Livia Harper
-7. 1400-1420: Anna Ketre
+7. 1400-1420: Sara Correia instead of Anna Ketre
 8. 1430-1450: Kajal Mistry
 9. 1500-1520: Lewis Murray
 10. 1530-1550: Ella Nelson
