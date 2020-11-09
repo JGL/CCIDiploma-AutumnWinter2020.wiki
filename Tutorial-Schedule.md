@@ -12,7 +12,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 4. 1130-1150: Elroy Smith
 5. 1200-1220: Karoline Kinzer
 6. 1230-1250: Grace Anderson
-7. 1400-1420: Open
+7. 1400-1420: Mara Anisia Cosleacara
 8. 1430-1450: Linda Cebecauerova
 9. 1500-1520: Catherine Chambers
 10. 1530-1550: Tilly Cullen
