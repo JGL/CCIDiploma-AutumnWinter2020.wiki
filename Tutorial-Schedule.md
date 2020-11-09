@@ -12,12 +12,14 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 4. 1130-1150: Elroy Smith
 5. 1200-1220: Karoline Kinzer
 6. 1230-1250: Grace Anderson
-7. 1400-1420: Anya Cato
+7. 1400-1420: Open
 8. 1430-1450: Linda Cebecauerova
 9. 1500-1520: Catherine Chambers
 10. 1530-1550: Tilly Cullen
 11. 1600-1620: Sara dos Santos Correia
 12. 1630-1650: Alex Goodall
+13. 1700-1720: Giulia Leoni
+14: 1730-1750: Anya Cato
 
 ## Week 5 - Tuesday 17th November 2020 (week 47 of 52)
 
