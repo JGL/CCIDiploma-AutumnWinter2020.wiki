@@ -4,35 +4,20 @@ Tutorials take place every Tuesday in two sessions:
 
 Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https://ual-cci.slack.com) and will be 20 minutes long. Please find a detailed schedule below:
 
-## Week 3 - Tuesday 3rd November 2020 (week 45 of 53)
-
-1. 1000-1020: Asharifa Clayton
-2. 1030-1050: Honor Crane
-3. 1100-1120: Tabitha-Jain Edensor
-4. 1130-1150: Kuba Glowniak
-5. 1200-1220: Antony Gotto
-6. 1230-1250: Livia Harper
-7. 1400-1420: Sara Correia instead of Anna Ketre
-8. 1430-1450: Kajal Mistry
-9. 1500-1520: Lewis Murray
-10. 1530-1550: Ella Nelson
-11. 1600-1620: Georgina Pratt
-12. 1630-1650: Jade Pughe
-
 ## Week 4 - Tuesday 10th November 2020 (week 46 of 53)
 
-1. 1000-1020: TBC
-2. 1030-1050: TBC
-3. 1100-1120: TBC
-4. 1130-1150: TBC
-5. 1200-1220: TBC
-6. 1230-1250: TBC
-7. 1400-1420: TBC
-8. 1430-1450: TBC
-9. 1500-1520: TBC
-10. 1530-1550: TBC
-11. 1600-1620: TBC
-12. 1630-1650: TBC
+1. 1000-1020: Guy Ronen
+2. 1030-1050: Pip Russon
+3. 1100-1120: Abi Sansome
+4. 1130-1150: Elroy Smith
+5. 1200-1220: Karoline Kinzer
+6. 1230-1250: Grace Anderson
+7. 1400-1420: Anya Cato
+8. 1430-1450: Linda Cebecauerova
+9. 1500-1520: Catherine Chambers
+10. 1530-1550: Tilly Cullen
+11. 1600-1620: Sara dos Santos Correia
+12. 1630-1650: Alex Goodall
 
 ## Week 5 - Tuesday 17th November 2020 (week 47 of 52)
 
@@ -203,3 +188,18 @@ Completed sessions:
 10. 1530-1550: Yasmin Ali Ahmed
 11. 1600-1620: Jade Alosno Baldo
 12. 1630-1650: Niall Ashley
+
+## Week 3 - Tuesday 3rd November 2020 (week 45 of 53)
+
+1. 1000-1020: Asharifa Clayton
+2. 1030-1050: Honor Crane
+3. 1100-1120: Tabitha-Jain Edensor
+4. 1130-1150: Kuba Glowniak
+5. 1200-1220: Antony Gotto
+6. 1230-1250: Livia Harper
+7. 1400-1420: Sara Correia instead of Anna Ketre
+8. 1430-1450: Kajal Mistry
+9. 1500-1520: Lewis Murray
+10. 1530-1550: Ella Nelson
+11. 1600-1620: Georgina Pratt
+12. 1630-1650: Jade Pughe
