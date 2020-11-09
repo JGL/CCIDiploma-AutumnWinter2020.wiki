@@ -16,7 +16,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 8. 1430-1450: Linda Cebecauerova
 9. 1500-1520: Catherine Chambers
 10. 1530-1550: Tilly Cullen
-11. 1600-1620: Sara dos Santos Correia
+11. 1600-1620: Anna Ketre
 12. 1630-1650: Alex Goodall
 13. 1700-1720: Giulia Leoni
 14. 1730-1750: Anya Cato
