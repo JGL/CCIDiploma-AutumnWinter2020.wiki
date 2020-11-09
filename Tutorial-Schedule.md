@@ -19,7 +19,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 11. 1600-1620: Sara dos Santos Correia
 12. 1630-1650: Alex Goodall
 13. 1700-1720: Giulia Leoni
-14: 1730-1750: Anya Cato
+14. 1730-1750: Anya Cato
 
 ## Week 5 - Tuesday 17th November 2020 (week 47 of 52)
 
