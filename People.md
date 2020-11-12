@@ -630,4 +630,16 @@ Rachel Steele aka [Lucky Contender - via the Wu-Tang name generator that Donald 
 * Favourite artist: Rachel Maclean 
 * Favourite thing to do at the moment: Spend time with my 5 pet rats, listen to podcasts/watch documentaries debunking QAnon, the ‘Satanic Panic’ and many other hoaxes/conspiracies and also trying to knit! 
 
+Hanyi Hao aka [Amazing Warrior - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+* Likes to be addressed as: Hanyi, she/her
+* I'm feeling I am constructing a spaceship when learning the course.
+* Studying: GD in creative computing
+* Likes: cooking, dancing, playing drums
+* Dislikes: my procrastination...
+* Favourite song (at the moment): Sweet Marie by the Walters
+* Favourite musicians: radio head, my chemical romance, Ryuichi Sakamoto
+* Favourite writer: Jorge Luis Borges, Herman Hesse, Woolf
+* Favourite book (at the moment): Siddhartha by Herman Hesse
+* Favourite artist: Chiharu Shiota, Bernini, Edward Hopper 
+* Favourite thing to do at the moment: play chess after binging the queen's gambit, take a dance class via phone, go supermarket
 
