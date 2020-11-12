@@ -620,6 +620,7 @@ Matt Walker aka [Vulgar Prophet - via the Wu-Tang name generator](https://www.me
 Rachel Steele aka [Lucky Contender - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 * Likes to be addressed as: Rachel, she/her
 * I'm feeling excited about creative computing!
+* Studying: Performance Design + Practice at CSM
 * Likes: Rats (I love my pet rats soooo much), vegan cooking, origins of conspiracy theories, knitting
 * Dislikes: people who don’t like rats, Tories and QAnon 
 * Favourite song (at the moment): WAP by Cardi B & Megan Thee Stallion
