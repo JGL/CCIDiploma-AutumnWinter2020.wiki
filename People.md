@@ -637,7 +637,7 @@ Hanyi Hao aka [Amazing Warrior - via the Wu-Tang name generator that Donald Glov
 * Likes: cooking, dancing, playing drums
 * Dislikes: my procrastination...
 * Favourite song (at the moment): Sweet Marie by the Walters
-* Favourite musicians: radio head, my chemical romance, Ryuichi Sakamoto
+* Favourite musicians: radiohead, my chemical romance, Ryuichi Sakamoto
 * Favourite writer: Jorge Luis Borges, Herman Hesse, Woolf
 * Favourite book (at the moment): Siddhartha by Herman Hesse
 * Favourite artist: Chiharu Shiota, Bernini, Edward Hopper 
