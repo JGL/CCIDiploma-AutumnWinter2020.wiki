@@ -616,3 +616,17 @@ Matt Walker aka [Vulgar Prophet - via the Wu-Tang name generator](https://www.me
 * Currently reading: Call Me By Your Name, André Aciman
 * Favourite artists: Hmmmmmm
 * Favourite thing to do at the moment: winding up my flatmate
+
+Rachel Steele aka [Lucky Contender - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+* Likes to be addressed as: Rachel, she/her
+* I'm feeling excited about creative computing!
+* Likes: Rats (I love my pet rats soooo much), vegan cooking, origins of conspiracy theories, knitting
+* Dislikes: people who don’t like rats, Tories and QAnon 
+* Favourite song (at the moment): WAP by Cardi B & Megan Thee Stallion
+* Favourite musicians: Hole, Bikini Kill, The Smashing Pumpkins, L7
+* Favourite writer: Shirley Jackson, Chuck Palahniuk, Stephen King
+* Favourite book (at the moment): Fever Dream by Samanta Schweblin
+* Favourite artist: Rachel Maclean 
+* Favourite thing to do at the moment: Spend time with my 5 pet rats, listen to podcasts/watch documentaries debunking QAnon, the ‘Satanic Panic’ and many other hoaxes/conspiracies and also trying to knit! 
+
+
