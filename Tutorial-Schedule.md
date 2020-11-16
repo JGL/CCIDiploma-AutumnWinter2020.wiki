@@ -4,37 +4,20 @@ Tutorials take place every Tuesday in two sessions:
 
 Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https://ual-cci.slack.com) and will be 20 minutes long. Please find a detailed schedule below:
 
-## Week 4 - Tuesday 10th November 2020 (week 46 of 53)
-
-1. 1000-1020: Guy Ronen
-2. 1030-1050: Pip Russon
-3. 1100-1120: Abi Sansome
-4. 1130-1150: Elroy Smith
-5. 1200-1220: Karoline Kinzer
-6. 1230-1250: Grace Anderson
-7. 1400-1420: Mara Anisia Cosleacara
-8. 1430-1450: Linda Cebecauerova
-9. 1500-1520: Catherine Chambers
-10. 1530-1550: Tilly Cullen
-11. 1600-1620: Anna Ketre
-12. 1630-1650: Alex Goodall
-13. 1700-1720: Giulia Leoni
-14. 1730-1750: Anya Cato
-
 ## Week 5 - Tuesday 17th November 2020 (week 47 of 52)
 
-1. 1000-1020: TBC
-2. 1030-1050: TBC
-3. 1100-1120: TBC
-4. 1130-1150: TBC
-5. 1200-1220: TBC
-6. 1230-1250: TBC
-7. 1400-1420: TBC
-8. 1430-1450: TBC
-9. 1500-1520: TBC
-10. 1530-1550: TBC
-11. 1600-1620: TBC
-12. 1630-1650: TBC
+1. 1000-1020: Lingyu Guo
+2. 1030-1050: Caitlin Higgs
+3. 1100-1120: Josef Murmann
+4. 1130-1150: Sophie Nadel
+5. 1200-1220: Gabrielle Ngoo
+6. 1230-1250: Ava Nizamis
+7. 1400-1420: Rocio Belen Rey Aloe
+8. 1430-1450: Joseph Sergi
+9. 1500-1520: Agata Slomka
+10. 1530-1550: Rachel Steele
+11. 1600-1620: Matthew Walker
+12. 1630-1650: Yume Watanabe
 
 ## Week 6 - Tuesday 24th November 2020 (week 48 of 53)
 
@@ -205,3 +188,21 @@ Completed sessions:
 10. 1530-1550: Ella Nelson
 11. 1600-1620: Georgina Pratt
 12. 1630-1650: Jade Pughe
+
+
+## Week 4 - Tuesday 10th November 2020 (week 46 of 53)
+
+1. 1000-1020: Guy Ronen
+2. 1030-1050: Pip Russon
+3. 1100-1120: Abi Sansome
+4. 1130-1150: Elroy Smith
+5. 1200-1220: Karoline Kinzer
+6. 1230-1250: Grace Anderson
+7. 1400-1420: Mara Anisia Cosleacara
+8. 1430-1450: Linda Cebecauerova
+9. 1500-1520: Catherine Chambers
+10. 1530-1550: Tilly Cullen
+11. 1600-1620: Anna Ketre
+12. 1630-1650: Alex Goodall
+13. 1700-1720: Giulia Leoni
+14. 1730-1750: Anya Cato
