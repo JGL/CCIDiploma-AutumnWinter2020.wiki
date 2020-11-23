@@ -6,18 +6,18 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 
 ## Week 6 - Tuesday 24th November 2020 (week 48 of 53)
 
-1. 0900-0920: TBC
-2. 0930-0950: TBC
-3. 1000-1020: TBC
-4. 1030-1050: TBC
-5. 1100-1120: TBC
-6. 1130-1150: TBC
-7. 1200-1220: TBC
-8. 1230-1250: TBC
-9. 1400-1420: TBC
-10. 1430-1450: TBC
-11. 1500-1520: TBC
-12. 1530-1550: TBC
+1. 0900-0920: Daniel Woodcock
+2. 0930-0950: Thomas Dear
+3. 1000-1020: Zhou Fang
+4. 1030-1050: Martynas Nikitenka
+5. 1100-1120: Ran Tai
+6. 1130-1150: William Brooks
+7. 1200-1220: Mara Cosleacara
+8. 1230-1250: Angelika Vladimirova
+9. 1400-1420: Patrick Walsh
+10. 1430-1450: Flo Ballamy
+11. 1500-1520: Molly Bee
+12. 1530-1550: Clara Booth
 
 ## Week 7 - Tuesday 1st December 2020 (week 49 of 53)
 
