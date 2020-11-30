@@ -7,14 +7,14 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 ## Week 7 - Tuesday 1st December 2020 (week 49 of 53)
 
 1. 1000-1020: Franki Callard
-2. 1030-1050: Farjana Choudry
-3. 1100-1120: Danielle Daley
+2. 1030-1050: Madison Neate
+3. 1100-1120: Karl Murphy
 4. 1130-1150: Molly Ellison
 5. 1200-1220: Imogen Fox
 6. 1230-1250: Tom Hagen
 7. 1400-1420: Aaliyah Jackson
 8. 1430-1450: Ben Jones
-9. 1500-1520: Constance Leterre
+9. 1500-1520: Giulia Leoni Monteiro
 
 ## Week 8 - Tuesday 8th December 2020 (week 50 of 52) 
 
