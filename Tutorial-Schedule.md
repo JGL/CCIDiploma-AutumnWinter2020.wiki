@@ -4,35 +4,17 @@ Tutorials take place every Tuesday in two sessions:
 
 Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https://ual-cci.slack.com) and will be 20 minutes long. Please find a detailed schedule below:
 
-## Week 6 - Tuesday 24th November 2020 (week 48 of 53)
-
-1. 0900-0920: Daniel Woodcock
-2. 0930-0950: Thomas Dear
-3. 1000-1020: Zhou Fang
-4. 1030-1050: Martynas Nikitenka
-5. 1100-1120: Ran Tai
-6. 1130-1150: William Brooks
-7. 1200-1220: Mara Cosleacara
-8. 1230-1250: Angelika Vladimirova
-9. 1400-1420: Patrick Walsh
-10. 1430-1450: Flo Ballamy
-11. 1500-1520: Molly Bee
-12. 1530-1550: Clara Booth
-
 ## Week 7 - Tuesday 1st December 2020 (week 49 of 53)
 
-1. 1000-1020: TBC
-2. 1030-1050: TBC
-3. 1100-1120: TBC
-4. 1130-1150: TBC
-5. 1200-1220: TBC
-6. 1230-1250: TBC
-7. 1400-1420: TBC
-8. 1430-1450: TBC
-9. 1500-1520: TBC
-10. 1530-1550: TBC
-11. 1600-1620: TBC
-12. 1630-1650: TBC
+1. 1000-1020: Franki Callard
+2. 1030-1050: Farjana Choudry
+3. 1100-1120: Danielle Daley
+4. 1130-1150: Molly Ellison
+5. 1200-1220: Imogen Fox
+6. 1230-1250: Tom Hagen
+7. 1400-1420: Aaliyah Jackson
+8. 1430-1450: Ben Jones
+9. 1500-1520: Constance Leterre
 
 ## Week 8 - Tuesday 8th December 2020 (week 50 of 52) 
 
@@ -207,3 +189,18 @@ Completed sessions:
 10. 1530-1550: Rachel Steele
 11. 1600-1620: Matthew Walker
 12. 1630-1650: Yume Watanabe
+
+## Week 6 - Tuesday 24th November 2020 (week 48 of 53)
+
+1. 0900-0920: Daniel Woodcock
+2. 0930-0950: Thomas Dear
+3. 1000-1020: Zhou Fang
+4. 1030-1050: Martynas Nikitenka
+5. 1100-1120: Ran Tai
+6. 1130-1150: William Brooks
+7. 1200-1220: Mara Cosleacara
+8. 1230-1250: Angelika Vladimirova
+9. 1400-1420: Patrick Walsh
+10. 1430-1450: Flo Ballamy
+11. 1500-1520: Molly Bee
+12. 1530-1550: Clara Booth
