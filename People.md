@@ -650,7 +650,7 @@ Elroy Smith aka [Misunderstood Madman - via the Wu-Tang name generator that Dona
 * Likes: Basketball, Films, My bed
 * Dislikes: Spiders.
 * Favourite song (_atm_): Them changes - Thundercat
-* Favourite musicians: Tame impala, 070 Shake, Denzel Curry, Rich Brian.
+* Favourite musicians: Tame impala, 070 Shake, Denzel Curry, headie one.
 * Favourite book: …
 * Favourite artist: Joseph Albers, Zach Lieberman, Peter Tarka
 * Favourite thing to do at the moment: Walking.
