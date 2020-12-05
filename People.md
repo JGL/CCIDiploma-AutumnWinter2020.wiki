@@ -643,3 +643,15 @@ Hanyi Hao aka [Amazing Warrior - via the Wu-Tang name generator that Donald Glov
 * Favourite artist: Chiharu Shiota, Bernini, Edward Hopper 
 * Favourite thing to do at the moment: play chess after binging the queen's gambit, take a dance class via phone, go supermarket
 
+Elroy Smith aka [Misunderstood Madman - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+* Likes to be addressed as: Elroy, he/him
+* I'm feeling cool.
+* Studying: Graphic & Media Design, LCC
+* Likes: Basketball, Films, My bed
+* Dislikes: Spiders.
+* Favourite song (_atm_): Them changes - Thundercat
+* Favourite musicians: Tame impala, 070 Shake, Denzel Curry, Rich Brian.
+* Favourite book: …
+* Favourite artist: Joseph Albers, Zach Lieberman, Peter Tarka
+* Favourite thing to do at the moment: Walking.
+
