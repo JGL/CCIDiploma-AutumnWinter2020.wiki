@@ -6,7 +6,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 
 ## Week 8 - Tuesday 8th December 2020 (week 50 of 52) 
 
-1. 1200-1220: Madison Neate
+1. 1200-1220: Tabitha-Jain Edensor 
 2. 1230-1250: Ella Richardson
 3. 1400-1420: Dan Welch
 4. 1430-1450: Yasmin Ali Ahmed
