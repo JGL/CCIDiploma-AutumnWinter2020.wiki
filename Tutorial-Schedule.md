@@ -4,32 +4,16 @@ Tutorials take place every Tuesday in two sessions:
 
 Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https://ual-cci.slack.com) and will be 20 minutes long. Please find a detailed schedule below:
 
-## Week 7 - Tuesday 1st December 2020 (week 49 of 53)
-
-1. 1000-1020: Franki Callard
-2. 1030-1050: Madison Neate
-3. 1100-1120: Karl Murphy
-4. 1130-1150: Molly Ellison
-5. 1200-1220: Imogen Fox
-6. 1230-1250: Tom Hagen
-7. 1400-1420: Aaliyah Jackson
-8. 1430-1450: Ben Jones
-9. 1500-1520: Giulia Leoni Monteiro
-
 ## Week 8 - Tuesday 8th December 2020 (week 50 of 52) 
 
-1. 1000-1020: TBC
-2. 1030-1050: TBC
-3. 1100-1120: TBC
-4. 1130-1150: TBC
-5. 1200-1220: TBC
-6. 1230-1250: TBC
-7. 1400-1420: TBC
-8. 1430-1450: TBC
-9. 1500-1520: TBC
-10. 1530-1550: TBC
-11. 1600-1620: TBC
-12. 1630-1650: TBC
+1. 1200-1220: Madison Neate
+2. 1230-1250: Ella Richardson
+3. 1400-1420: Dan Welch
+4. 1430-1450: Yasmin Ali Ahmed
+5. 1500-1520: Jade Alonso Baldo
+6. 1530-1550: Niall Ashley
+7. 1600-1620: Asharifa Clayton
+8. 1630-1650: Honor Crane
 
 ## Week 9 - Tuesday 15th December 2020 (week 51 of 53)
 
@@ -204,3 +188,15 @@ Completed sessions:
 10. 1430-1450: Flo Ballamy
 11. 1500-1520: Molly Bee
 12. 1530-1550: Clara Booth
+
+## Week 7 - Tuesday 1st December 2020 (week 49 of 53)
+
+1. 1000-1020: Franki Callard
+2. 1030-1050: Madison Neate
+3. 1100-1120: Karl Murphy
+4. 1130-1150: Molly Ellison
+5. 1200-1220: Imogen Fox
+6. 1230-1250: Tom Hagen
+7. 1400-1420: Aaliyah Jackson
+8. 1430-1450: Ben Jones
+9. 1500-1520: Giulia Leoni Monteiro
