@@ -10,11 +10,12 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 2. 1030-1050: Hanyi Hao
 3. 1100-1120: Livia Harper
 4. 1130-1150: Anna Ketre
-5. 1200-1220: Kajal Mistry
+5. 1200-1220: Tabitha Jain Edensor
 6. 1230-1250: Lewis Murray
 7. 1400-1420: Ella Nelson
 8. 1430-1450: Georgina Pratt
 9. 1500-1520: Jade Pughe
+10. 1530-1550: Kajal Mistry
 
 ## Week 10 - Tuesday 12th January 2021 (week 2 of 52)
 
