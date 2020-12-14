@@ -4,31 +4,17 @@ Tutorials take place every Tuesday in two sessions:
 
 Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https://ual-cci.slack.com) and will be 20 minutes long. Please find a detailed schedule below:
 
-## Week 8 - Tuesday 8th December 2020 (week 50 of 52) 
-
-1. 1200-1220: Kuba Glowniak
-2. 1230-1250: Ella Richardson
-3. 1400-1420: Dan Welch
-4. 1430-1450: Yasmin Ali Ahmed
-5. 1500-1520: Jade Alonso Baldo
-6. 1530-1550: Niall Ashley
-7. 1600-1620: Asharifa Clayton
-8. 1630-1650: Honor Crane
-
 ## Week 9 - Tuesday 15th December 2020 (week 51 of 53)
 
-1. 1000-1020: TBC
-2. 1030-1050: TBC
-3. 1100-1120: TBC
-4. 1130-1150: TBC
-5. 1200-1220: TBC
-6. 1230-1250: TBC
-7. 1400-1420: TBC
-8. 1430-1450: TBC
-9. 1500-1520: TBC
-10. 1530-1550: TBC
-11. 1600-1620: TBC
-12. 1630-1650: TBC
+1. 1000-1020: Mark Gotto
+2. 1030-1050: Hanyi Hao
+3. 1100-1120: Livia Harper
+4. 1130-1150: Anna Ketre
+5. 1200-1220: Kajal Mistry
+6. 1230-1250: Lewis Murray
+7. 1400-1420: Ella Nelson
+8. 1430-1450: Georgina Pratt
+9. 1500-1520: Jade Pughe
 
 ## Week 10 - Tuesday 12th January 2021 (week 2 of 52)
 
@@ -200,3 +186,14 @@ Completed sessions:
 7. 1400-1420: Aaliyah Jackson
 8. 1430-1450: Ben Jones
 9. 1500-1520: Giulia Leoni Monteiro
+
+## Week 8 - Tuesday 8th December 2020 (week 50 of 52) 
+
+1. 1200-1220: Kuba Glowniak
+2. 1230-1250: Ella Richardson
+3. 1400-1420: Dan Welch
+4. 1430-1450: Yasmin Ali Ahmed
+5. 1500-1520: Jade Alonso Baldo
+6. 1530-1550: Niall Ashley
+7. 1600-1620: Asharifa Clayton
+8. 1630-1650: Honor Crane
