@@ -6,18 +6,18 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 
 ## Week 10 - Tuesday 12th January 2021 (week 2 of 52)
 
-1. 1000-1020: TBC
-2. 1030-1050: TBC
-3. 1100-1120: TBC
-4. 1130-1150: TBC
-5. 1200-1220: TBC
-6. 1230-1250: TBC
-7. 1400-1420: TBC
-8. 1430-1450: TBC
-9. 1500-1520: TBC
-10. 1530-1550: TBC
-11. 1600-1620: TBC
-12. 1630-1650: TBC
+1. 1000-1020: Flo Ballamy
+2. 1030-1050: Molly Bee
+3. 1100-1120: Molly Ellison
+4. 1130-1150: Guy Ronen
+5. 1200-1220: Pip Russon
+6. 1230-1250: Abi Sansome
+7. 1400-1420: Elroy Smith
+8. 1430-1450: Karoline Winzer
+9. 1500-1520: Grace Anderson
+10. 1530-1550: Anya Cato
+11. 1600-1620: Linda Cebecauero
+12. 1630-1650: Catherine Chambers
 
 ## Week 11 - Tuesday 19th January 2021 (week 3 of 52)
 
