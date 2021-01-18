@@ -51,7 +51,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 
 Further tutorial sessions are TBC.
 
-Completed sessions:
+# Completed sessions:
 
 ## Week 1 - Tuesday 20th October 2020 (week 43 of 53)
 
