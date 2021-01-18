@@ -11,7 +11,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 3. 1100-1120: Franki Callard
 4. 1130-1150: Misha Notley
 5. 1200-1220: Daniel Woodcock
-6. 1230-1250: Agate Slomka
+6. 1230-1250: Agata Slomka
 7. 1400-1420: Jade Baldo
 8. 1430-1450: Karl Murphy
 9. 1500-1520: Ran Tai
